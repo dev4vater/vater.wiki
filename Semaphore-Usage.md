@@ -1,1 +1,1 @@
-Information on how to use Semaphore
+# How to Use Semaphore
