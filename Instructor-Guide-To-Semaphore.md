@@ -4,8 +4,10 @@
 
 ## Relevant Task Templates
 
-## Creating Teams 
-
 ## Successful Class Creation
 
 ## Troubleshooting Tips
+
+## Creating Teams 
+
+
