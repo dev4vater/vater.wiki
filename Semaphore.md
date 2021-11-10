@@ -1,1 +1,0 @@
-# Instructor Guide to Semaphore
