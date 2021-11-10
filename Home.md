@@ -1,1 +1,3 @@
-Welcome to the vater wiki!
+Welcome to the Vater wiki!
+
+## What is Vater?
