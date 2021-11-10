@@ -1,1 +1,7 @@
-#Purpose of Semaphore
+## Purpose of Semaphore
+
+## Dashboard Display
+
+## Relevant Task Templates
+
+## Creating Teams 
