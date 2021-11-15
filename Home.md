@@ -1,4 +1,4 @@
-![Welcome to Vater](diagram/MadDuck.png)
+![Welcome to Vater](diagram/instructorExperience.drawio)
 
 ## What is the goal of Vater?
 
