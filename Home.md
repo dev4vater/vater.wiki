@@ -1,4 +1,4 @@
-![Welcome to the Vater wiki!](diagram/Mad Duck.png)
+![Welcome to the Vater wiki!](/diagram/Mad Duck.png)
 
 ## What is the goal of Vater?
 
