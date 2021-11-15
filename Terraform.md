@@ -8,4 +8,4 @@
 ![](https://github.com/uwardlaw/vater/blob/main/diagram/terraformDesign.svg)
 
 
-# How to Use Terraform
+## How to Use Terraform
