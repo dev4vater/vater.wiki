@@ -1,4 +1,4 @@
-![Welcome to Vater](vater/diagram/instructorExperience.drawio)
+![Welcome to Vater](https://github.com/uwardlaw/vater/blob/main/diagram/MADDUCK.JPG)
 
 ## What is the goal of Vater?
 
