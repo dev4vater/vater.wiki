@@ -1,4 +1,4 @@
-![](diagram/MadDucks.png)
+![Welcome to Vater](diagram/MadDuck.png)
 
 ## What is the goal of Vater?
 
