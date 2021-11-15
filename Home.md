@@ -1,4 +1,4 @@
-![Welcome to Vater](diagram/instructorExperience.drawio)
+![Welcome to Vater](vater/diagram/instructorExperience.drawio)
 
 ## What is the goal of Vater?
 
