@@ -8,5 +8,5 @@ The goal of Vater is to develop an interactive range that can be utilized by stu
 * Consistent student experience
 * Improved knowledge management
 
-## How Will This Project Be Implemented?
+## How Will Instructors Interact With Vater?
 ![](https://github.com/uwardlaw/vater/blob/main/diagram/instructorExperience.svg)
