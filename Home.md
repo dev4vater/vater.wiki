@@ -18,7 +18,9 @@ Some benefits of implementing IAC include:
 
 With IAC, the IT infrastructure managed comprises of both physical equipment, such as bare-metal servers, as well as virtual machines, and associated configuration resources. 
 
-**Ansible:** can be used to describe the desired state of the infrastructure, which the tool can then provision. Ansible Automation can also be used for configuration management to maintain the systems in the desired state/
+**Ansible:** can be used to describe the desired state of the infrastructure, which the tool can then provision. Ansible Automation can also be used for configuration management to maintain the systems in the desired state.
+
+**Gitea:** is an open-source software package for hosting software development version control using Git as well as other collaborative features like bug tracking, wikis, and code review.
 
 ![](https://github.com/uwardlaw/vater/blob/main/diagram/range.svg)
 
