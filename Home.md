@@ -12,7 +12,7 @@ Some benefits of implementing IAC include:
 
 * **Infrastructure Automation:**  IAC enables speed through faster execution when configuring the infrastructure and removes the risk associated with human error, like manual configuration.
 
-* ** Consistent student experience:** By documenting your configuration  specification, IAC aids configuration management and helps avoid undocumented, ad-hoc configuration changes. As a result, students will have the same environment every time. 
+* **Consistent student experience:** By documenting your configuration  specification, IAC aids configuration management and helps avoid undocumented, ad-hoc configuration changes. As a result, students will have the same environment every time. 
 
 ## What Is The Diagram Of The Infrastructure? 
 
