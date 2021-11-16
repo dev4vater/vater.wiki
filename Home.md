@@ -2,13 +2,24 @@
 
 ## What is the goal of Vater?
 
-The goal of Vater is to develop an interactive range that can be utilized by students. This range will be created using Infrastructure As Code (IAC) principles. The benefits of implementing IAC include: 
+The goal of Vater is to develop an interactive range that can be utilized by students. This range will be created using Infrastructure As Code (IAC) principles. 
 
-* Provider agnostic 
-* Consistent student experience
-* Improved knowledge management
+## What Is Infrastructure As Code?
+
+Infrastructure As Code is the managing and provisioning of infrastructure code, either with scripts or declarative definitions, instead of through manual processes. 
+
+Some benefits of implementing IAC include: 
+
+* **Infrastructure Automation:**  IAC enables speed through faster execution when configuring the infrastructure and removes the risk associated with human error, like manual configuration.
+
+* ** Consistent student experience:** By documenting your configuration  specification, IAC aids configuration management and helps avoid undocumented, ad-hoc configuration changes. As a result, students will have the same environment every time. 
 
 ## What Is The Diagram Of The Infrastructure? 
+
+With IAC, the IT infrastructure managed comprises of both physical equipment, such as bare-metal servers, as well as virtual machines, and associated configuration resources. 
+
+**Ansible: ** can be used to describe the desired state of the infrastructure, which the tool can then provision. Ansible Automation can also be used for configuration management to maintain the systems in the desired state/
+
 ![](https://github.com/uwardlaw/vater/blob/main/diagram/range.svg)
 
 ## How Will Instructors Interact With Vater?
