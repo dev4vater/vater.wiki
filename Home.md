@@ -22,6 +22,8 @@ With IAC, the IT infrastructure managed comprises of both physical equipment, su
 
 **Gitea:** is an open-source software package for hosting software development version control using Git as well as other collaborative features like bug tracking, wikis, and code review.
 
+**Terraform:** is an IAC tool that allows the user to build, change, and version infrastructure safely and efficiently. Terraform uses a high-level configuration language in human-readable, declarative configuration files. 
+
 ![](https://github.com/uwardlaw/vater/blob/main/diagram/range.svg)
 
 ## How Will Instructors Interact With Vater?
