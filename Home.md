@@ -12,7 +12,7 @@ Some benefits of implementing with IAC design principles include:
 
 * **Infrastructure automation:** IAC enables speed through faster execution when configuring the infrastructure and removes the risk associated with human error, like manual configuration.
 
-* **Range curriculum and content maintainability:** Instructors and range scenario developers make changes in one centralized location in a way that removes any ambiguity or need for interpretation on the part of those who inherit the range years down the road.
+* **Range curriculum and content maintenance:** Instructors and range scenario developers make changes in one centralized location in a way that removes any ambiguity or need for interpretation on the part of those who inherit the range years down the road.
 
 * **Consistent student experience:** By documenting your configuration  specification, IAC aids configuration management and helps avoid undocumented, ad-hoc configuration changes. As a result, students will have the same environment every time. 
 
