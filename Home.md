@@ -16,7 +16,7 @@ Some benefits of implementing with IAC design principles include:
 
 ## How is the range structured?
 
-With IAC, the IT infrastructure managed comprises of both physical equipment, such as bare-metal servers, as well as virtual machines, and associated configuration resources. 
+With IAC, the IT infrastructure managed includes physical equipment, such as bare-metal servers, virtual machines, and associated configuration resources. 
 
 **Ansible:** can be used to describe the desired state of the infrastructure, which the tool can then provision. Ansible Automation can also be used for configuration management to maintain the systems in the desired state.
 
@@ -28,6 +28,6 @@ With IAC, the IT infrastructure managed comprises of both physical equipment, su
 
 ![](https://github.com/uwardlaw/vater/blob/main/diagram/range.svg)
 
-## How Will Instructors Interact With VATER?
+## How will instructors interact with VATER?
 ![](https://github.com/uwardlaw/vater/blob/main/diagram/instructorExperience.svg)
 
