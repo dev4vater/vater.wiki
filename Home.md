@@ -2,7 +2,7 @@
 
 ## Project goal
 
-Virtualization-Agnostic Training and Evaluation Range (VATER)
+VATER == Virtualization-Agnostic Training and Evaluation Range
 
 The goal of VATER is to develop an interactive range that can be utilized by students, with a focus on making the range solution resilient and sustainable in the face of anticipated changes. This range will be created using Infrastructure As Code (IAC) principles. 
 
