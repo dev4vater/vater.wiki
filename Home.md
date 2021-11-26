@@ -2,6 +2,8 @@
 
 ## Project goal
 
+Virtualization-Agnostic Training and Evaluation Range (VATER)
+
 The goal of VATER is to develop an interactive range that can be utilized by students, with a focus on making the range solution resilient and sustainable in the face of anticipated changes. This range will be created using Infrastructure As Code (IAC) principles. 
 
 ## Infrastructure As Code
@@ -23,6 +25,8 @@ With IAC, the IT infrastructure managed includes physical equipment, such as bar
 * **Ansible:** can be used to describe the desired state of the infrastructure, which the tool can then provision. Ansible Automation can also be used for configuration management to maintain the systems in the desired state.
 
 * **Gitea:** is an open-source software package for hosting software development version control using Git as well as other collaborative features like bug tracking, wikis, and code review.
+
+* **Packer:** is an IAC tool that enables the developer to define a virtual machine purely in code. This provides an alternative to the traditional model of building and maintaining virtual machine snapshots.
 
 * **Terraform:** is an IAC tool that allows the user to build, change, and version infrastructure safely and efficiently. Terraform uses a high-level configuration language in human-readable, declarative configuration files. 
 
