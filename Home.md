@@ -14,7 +14,7 @@ Some benefits of implementing with IAC design principles include:
 
 * **Consistent student experience:** By documenting your configuration  specification, IAC aids configuration management and helps avoid undocumented, ad-hoc configuration changes. As a result, students will have the same environment every time. 
 
-## What Is The Diagram Of The Infrastructure? 
+## How is the range structured?
 
 With IAC, the IT infrastructure managed comprises of both physical equipment, such as bare-metal servers, as well as virtual machines, and associated configuration resources. 
 
