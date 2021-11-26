@@ -4,7 +4,7 @@
 
 The goal of VATER is to develop an interactive range that can be utilized by students, with a focus on making the range solution resilient and sustainable in the face of anticipated changes. This range will be created using Infrastructure As Code (IAC) principles. 
 
-## What Is Infrastructure As Code?
+## What is Infrastructure As Code?
 
 Infrastructure As Code is the managing and provisioning of infrastructure code, either with scripts or declarative definitions, instead of through manual processes. 
 
