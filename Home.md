@@ -26,7 +26,7 @@ With IAC, the IT infrastructure managed includes physical equipment, such as bar
 
 * **Gitea:** is an open-source software package for hosting software development version control using Git as well as other collaborative features like bug tracking, wikis, and code review.
 
-* **Packer:** is an IAC tool that enables the developer to define a virtual machine purely in code. This provides an alternative to the traditional model of building and maintaining virtual machine snapshots.
+* **Packer:** is an IAC tool that enables the developer to define a virtual machine purely in a code-based configuration file. This provides an alternative to the traditional model of building and maintaining virtual machine snapshots.
 
 * **Terraform:** is an IAC tool that allows the user to build, change, and version infrastructure safely and efficiently. Terraform uses a high-level configuration language in human-readable, declarative configuration files. 
 
