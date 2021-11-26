@@ -20,13 +20,13 @@ Some benefits of implementing with IAC design principles include:
 
 With IAC, the IT infrastructure managed includes physical equipment, such as bare-metal servers, virtual machines, and associated configuration resources. 
 
-**Ansible:** can be used to describe the desired state of the infrastructure, which the tool can then provision. Ansible Automation can also be used for configuration management to maintain the systems in the desired state.
+* **Ansible:** can be used to describe the desired state of the infrastructure, which the tool can then provision. Ansible Automation can also be used for configuration management to maintain the systems in the desired state.
 
-**Gitea:** is an open-source software package for hosting software development version control using Git as well as other collaborative features like bug tracking, wikis, and code review.
+* **Gitea:** is an open-source software package for hosting software development version control using Git as well as other collaborative features like bug tracking, wikis, and code review.
 
-**Terraform:** is an IAC tool that allows the user to build, change, and version infrastructure safely and efficiently. Terraform uses a high-level configuration language in human-readable, declarative configuration files. 
+* **Terraform:** is an IAC tool that allows the user to build, change, and version infrastructure safely and efficiently. Terraform uses a high-level configuration language in human-readable, declarative configuration files. 
 
-**Guacamole:** is a clientless remote desktop gateway that supports standard protocols like VNC, RDP, and SSH. As long as you have access to a web browser, you have access to your machines.
+* **Guacamole:** is a clientless remote desktop gateway that supports standard protocols like VNC, RDP, and SSH. As long as you have access to a web browser, you have access to your machines.
 
 ![](https://github.com/uwardlaw/vater/blob/main/diagram/range.svg)
 
