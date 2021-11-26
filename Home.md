@@ -2,7 +2,7 @@
 
 ## What is the goal of VATER?
 
-The goal of VATER is to develop an interactive range that can be utilized by students. This range will be created using Infrastructure As Code (IAC) principles. 
+The goal of VATER is to develop an interactive range that can be utilized by students, with a focus on making the range solution resilient and sustainable in the face of anticipated changes. This range will be created using Infrastructure As Code (IAC) principles. 
 
 ## What Is Infrastructure As Code?
 
