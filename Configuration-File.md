@@ -3,16 +3,19 @@
 
 ```json
 {
-  # Enables the development environment setup, including write access key creation / installation on Control
+  # Enables the development environment setup, including write access
+  #   key creation / installation on Control
   #   and various debugging print messages.
   "dev" : { "enable" : true },
 
-  # This is information about the Control node. The vater/ directory should sit in project_path
+  # This is information about the Control node.
+  #   The vater/ directory should sit in project_path
   "host" : {
       "hostname" : "control",
       "project_path" : "/home/control/"
     },
-  # Changing the content_repo alters what repository is used for the different lab environments. ROUS requires
+  # Changing the content_repo alters what repository is
+  #   used for the different lab environments. ROUS requires
   #   access to the private repository
   "repos" : [ {
         "content_repo" : {
