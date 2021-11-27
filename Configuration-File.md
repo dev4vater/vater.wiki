@@ -10,6 +10,7 @@
 
   # This is information about the Control node.
   #   The vater/ directory should sit in project_path
+  #   E.g. '/home/control/vater/'
   "host" : {
       "hostname" : "control",
       "project_path" : "/home/control/"
