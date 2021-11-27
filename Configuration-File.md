@@ -1,5 +1,5 @@
 
-`config.json` is used by the CLI to configure the different services.
+`config.json` is used by the CLI to configure the different services and has various options for users to edit.
 
 ```json
 {
