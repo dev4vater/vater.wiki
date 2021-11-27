@@ -38,6 +38,10 @@
   #   Components of the same service must follow the naming convention
   #   Where serviceB_component1 and serviceB_component2 are grouped
   #   and handled together by a serviceB.py (see CLI Development for more)
+
+# Note, the default passwords are only used in dev mode. 
+#   the user is otherwise prompted for a password when using
+#   the CLI
   "services" : [ {
         "gitea" : {
             "config_password" : "config",
