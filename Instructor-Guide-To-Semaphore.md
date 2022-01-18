@@ -1,6 +1,7 @@
 ## Purpose of Semaphore
 
 ## Dashboard Display
+Runs on `control` port `4000`
 
 ## Relevant Task Templates
 
