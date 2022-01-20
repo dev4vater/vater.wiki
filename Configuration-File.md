@@ -1,6 +1,7 @@
 
 `config.json` is used by the CLI to configure the different services and has various options for users to edit.
 
+
 ```json
 {
   # Enables the development environment setup, including write access
