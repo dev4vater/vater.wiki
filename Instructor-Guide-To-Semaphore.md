@@ -13,7 +13,9 @@ Create Class
 Destroy Class
 ```
 
-## Successful Class Creation
+## Create Class
+To create a class you must enter the class number and the number of students in the task template.  The class number must start with a 'U' for UCWT or a 'C' for CWO.  The number of students must not have a leading zero.
+
 After successfully running `Create Class` template, refresh the browser.  The new class will appear as a project in the top left.
 
 ## Troubleshooting Tips
