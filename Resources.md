@@ -14,6 +14,6 @@
 # Gitea
 
 # Semaphore
-[Semaphore dockerfile](https://github.com/ansible-semaphore/semaphore/blob/develop/deployment/docker/dev/Dockerfile)
-[API](https://ansible-semaphore.com/api/)
+- [Semaphore dockerfile](https://github.com/ansible-semaphore/semaphore/blob/develop/deployment/docker/dev/Dockerfile)
+- [API](https://ansible-semaphore.com/api/)
 
