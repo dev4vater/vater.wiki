@@ -19,6 +19,9 @@ To create a class you must enter the class number and the number of students in 
 After successfully running `Create Class` template, refresh the browser.  The new class will appear as a project in the top left.
 
 ## Troubleshooting Tips
+If a task fails, the first step is to rerun the task.  Occasionally with large builds instructions are not processed by `vsphere` properly and a 2nd attempt will correct this problem.
+
+If not please create a new issue describing the task you were attempting and the error message
 
 ## Creating Teams 
 
