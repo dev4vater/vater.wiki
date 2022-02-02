@@ -7,6 +7,7 @@
 - [Implicit localhost](https://docs.ansible.com/ansible/2.6/inventory/implicit_localhost.html)
 - [vCenter guide](https://pelegit.co.il/how-to-run-ansible-on-vcenter/)
 - [Primary Ansible reference for VMware](https://docs.ansible.com/ansible/latest/collections/community/vmware/index.html#scenario-guide)
+- [Ansible VMware Guide](https://docs.ansible.com/ansible/latest/scenario_guides/guide_vmware.html)
 
 # Containers
 [Root user in Semaphore](https://stackoverflow.com/questions/61683448/how-to-run-bash-as-user-root-on-alpine-images-with-docker-su-must-be-suid-to-w)
