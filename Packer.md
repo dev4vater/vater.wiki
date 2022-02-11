@@ -20,3 +20,7 @@ Packer Docs
 Chaining 
 - https://medium.com/swlh/chaining-machine-image-builds-with-packer-b6fd99e35049
 - https://github.com/uwardlaw/vater/issues/130
+
+## Limit to parallel builds
+Parallel builds, while time efficient are resource intensive - current resources prevent **>4** parallel builds
+- more builds attempted will fail due to memory usage
