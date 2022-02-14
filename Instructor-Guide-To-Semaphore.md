@@ -12,6 +12,14 @@ Build VMs
 Create Class
 Destroy Class
 ```
+Within a `Class` project, task templates are:
+```
+Create Range
+Destroy Range
+Revert VM
+Reset VM
+Rebuild VM
+```
 
 ## Create Class
 To create a class you must enter the class number and the number of students in the task template.  The class number must start with a 'U' for UCWT or a 'C' for CWO.  The number of students must not have a leading zero.
@@ -23,5 +31,4 @@ If a task fails, the first step is to rerun the task.  Occasionally with large b
 
 If not please create a new issue describing the task you were attempting and the error message
 
-## Creating Teams 
 
