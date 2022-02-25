@@ -2,7 +2,9 @@
 Semaphore provides a GUI that Instructors and Developers can use to interact with ansible playbooks. [Website](https://ansible-semaphore.com/)
 
 ## Dashboard Display
-Runs on `control` port `4000`. 
+Runs on `control` port `4000`.
+
+Access via web browser of choice: `x.x.x.x:4000`
 
 ## Relevant Task Templates
 From the `Management` project, task templates are:
@@ -19,6 +21,7 @@ Destroy Range
 Revert VM
 Reset VM
 Rebuild VM
+Other Enclave Specific Actions
 ```
 
 ## Create Class
