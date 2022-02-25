@@ -14,3 +14,7 @@ When semaphore runs it will create a copy of the `gitea` repository named `repos
 
 ## Troubleshooting Packer Builds
 When building packer templates - the `--force` option deletes previous build artifacts. To circumvent loss of development progress, a good development practice is to alternate between a `production folder` and a `testing folder`. Once "testing" completes sucessfully, you can `packer build --force` with confidence in the `production folder`.
+
+## In the case the Destroy Class does not function
+Go to Settings > Delete Project (big red button)
+This doe NOT delete the range and Destroy Range should still function separately.
