@@ -7,7 +7,9 @@ The ansible playbooks are located in `rous/tasks`.  These playbooks use variable
 ## Troubleshooting Gitea
 `gitea` hosts a local copy of a branch of code located in the `rous` repository.  In `gitea` the branch is called `master`.  By using the `vater sync -b <branch name>` command, any specified branch of the `rous` repository is copied into `gitea`.  
 
-If this is not successful use the CLI to clean and restart the service
+If this is not successful use the CLI to clean and restart the service:
+
+`vater clean -s semaphore` then `vater restart -s semaphore` (_**After cleaning**_ - restarting will take about 10min to rebuild the docker container)
 
 ## Removing repositories from Semaphore
 When semaphore runs it will create a copy of the `gitea` repository named `repository_project#_#`.  This repository should be updated anytime the code changes in `gitea`.  If it fails to update, you can access the docker host with this command _________.  Then navigate to `/tmp/semaphore` and run the command `rm -rf repository_project#_#` Rerunning the task template will cause semaphore to make a new copy of the code in gitea
