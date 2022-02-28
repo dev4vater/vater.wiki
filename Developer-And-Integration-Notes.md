@@ -16,6 +16,9 @@ When semaphore runs it will create a copy of the `gitea` repository named `repos
 
 ## Troubleshooting Packer Builds
 When building packer templates - the `--force` option deletes previous build artifacts. To circumvent loss of development progress, a good development practice is to alternate between a `production folder` and a `testing folder`. Once "testing" completes sucessfully, you can `packer build --force` with confidence in the `production folder`.
+The easiest way to do that is with a `-var` argument to override the `vcenter_folder` variable:
+
+ex. `packer build --only vsphere-iso.machine --var-file machine.pkrvars.hcl -var vcenter_folder="test" .`
 
 ## In the case the Destroy Class does not function
 Go to Settings > Delete Project (big red button)
