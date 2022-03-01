@@ -23,3 +23,14 @@ ex. `packer build --only vsphere-iso.machine --var-file machine.pkrvars.hcl -var
 ## In the case the Destroy Class does not function
 Go to Settings > Delete Project (big red button)
 This doe NOT delete the range and Destroy Range should still function separately.
+
+## Using Chocolatey
+We install and use `chocolatey` as a windows package manager. Below are listed some useful commands and options for making sure software is installed properly. **Run as Administrator or from an elevated shell**
+
+`clist --local-only` - lists all packages installed
+
+`choco install <programName> -y` - installs program answering affirmative to all prompts
+
+`choco install --allowunofficial <programName> --version=<X.X.X> -y` - allows unlisted installation, use if using an installer that hasn't been approved by `chocolatey` moderators (NetworkMiner 2.7.2 is an example of where this is needed)
+
+`choco install <programName> -n` - download package and "install" without actually installing, finish installation by running the installation script in `C:\ProgramData\chocolatey\lib\<programName>\tools`
