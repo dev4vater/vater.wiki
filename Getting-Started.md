@@ -1,3 +1,9 @@
+# VirtualBox/VMware Set Up
+Vater will be run on a VM server. VirutalBox or VMWare will work for this project, although experience has seen VirtualBox creating fewer issues.
+- Virtual Box Set Up
+- VMWare Set Up 
+
+
 # Downloading VM server
 - Manually provision a control VM using Ubuntu 20.04 Server
 - https://releases.ubuntu.com/20.04/
