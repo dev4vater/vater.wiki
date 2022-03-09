@@ -6,9 +6,11 @@
     - 4 GB RAM
     - 60 GB storage in /
 # Set up
-- Setup script
-   - In your home directory run "git clone https://github.com/uwardlaw/vater"
-   - Cd vater/control-services/bin
+- Clone Vater repository to you home directory(~)
+   - In you home directory run "git clone https://github.com/uwardlaw/vater"
+- Navigate to setup.sh
+   - cd vater/control-services/bin
+- Run set up script
    - ./setup.sh
 # Info about rous
 - uwardlaw/rous is a config_repo that is a private repo that configures what platform to build the range on
@@ -20,7 +22,7 @@
 # Running vater 
 - Once setup.sh is complete
 - To run Vater:
-   - Cd vater/control-services
+   - cd vater/control-services
    - sudo docker-compose up 
 - This will set up and run the docker containing Vater and Vater will start
   - NOTE: Currently (March 2022) There is an issue with the env name on the semaphore configuration that causes a build fail 
