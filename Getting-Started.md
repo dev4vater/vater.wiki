@@ -6,7 +6,7 @@
     - 4 GB RAM
     - 60 GB storage in /
 # Set up
-- Clone Vater repository to you home directory(~)
+- Clone Vater repository to your home directory(~)
    - In you home directory run "git clone https://github.com/uwardlaw/vater"
 - Navigate to setup.sh
    - cd vater/control-services/bin
