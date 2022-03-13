@@ -34,3 +34,6 @@ We install and use `chocolatey` as a windows package manager. Below are listed s
 `choco install --allowunofficial <programName> --version=<X.X.X> -y` - allows unlisted installation, use if using an installer that hasn't been approved by `chocolatey` moderators (NetworkMiner 2.7.2 is an example of where this is needed)
 
 `choco install <programName> -n` - download package and "install" without actually installing, finish installation by running the installation script in `C:\ProgramData\chocolatey\lib\<programName>\tools`
+
+## Server Error
+`Build 'vsphere-iso.windows' errored after 5 seconds 60 milliseconds: ServerFaultCode: Cannot complete login due to an incorrect user name or password.` - If these error occurs when attempting and builds - verify vCenter credentials
