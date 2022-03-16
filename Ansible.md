@@ -23,9 +23,9 @@ A basic command in Ansible will accomplish:
 
 More Information on Getting Started with Ansible: 
 
-- `Getting Started <https://docs.ansible.com/ansible/latest/user_guide/intro_getting_started.html#intro-getting-started>`_
+- Getting Started <https://docs.ansible.com/ansible/latest/user_guide/intro_getting_started.html#intro-getting-started>
 
-- `User Guide <https://docs.ansible.com/ansible/latest/user_guide/index.html>`_
+- User Guide <https://docs.ansible.com/ansible/latest/user_guide/index.html>
  
 Ansible & VMware
 =======
@@ -35,17 +35,17 @@ The best way to interact with your hosts is to use the VMware dynamic inventory 
 
 More Information on Ansible & VMWare: 
 
-- `VMWare Inventory <https://docs.ansible.com/ansible/latest/scenario_guides/vmware_scenarios/vmware_inventory.html>`_
+- VMWare Inventory <https://docs.ansible.com/ansible/latest/scenario_guides/vmware_scenarios/vmware_inventory.html>
 
 A particular scenario within VATER where the interaction between Ansible and VMWare is relevant includes utilizing Ansible to clone a VM from already existing VMware template: 
 
-- `Cloning VM <https://docs.ansible.com/ansible/latest/scenario_guides/vmware_scenarios/scenario_clone_template.html>`_
+- Cloning VM <https://docs.ansible.com/ansible/latest/scenario_guides/vmware_scenarios/scenario_clone_template.html>
    
 More Information on Ansible: 
 
-- `Ansible VMware Guide <https://docs.ansible.com/ansible/latest/scenario_guides/guide_vmware.html>`__
+- Ansible VMware Guide <https://docs.ansible.com/ansible/latest/scenario_guides/guide_vmware.html>
 
--  `Primary Ansible reference for VMware <https://docs.ansible.com/ansible/latest/collections/community/vmware/index.html#scenario-guide>`_
+-  Primary Ansible reference for VMware <https://docs.ansible.com/ansible/latest/collections/community/vmware/index.html#scenario-guide>
    
 Ansible Playbooks
 =================
@@ -69,12 +69,12 @@ Most Ansible modules check whether the desired final state has already been achi
 
 More Information on Playbooks: 
 
--  `Playbooks <https://docs.ansible.com/ansible/latest/user_guide/playbooks_intro.html>`_
+-  Playbooks <https://docs.ansible.com/ansible/latest/user_guide/playbooks_intro.html>
 
--  `Playbook Keywords <https://docs.ansible.com/ansible/latest/reference_appendices/playbooks_keywords.html>`_
+-  Playbook Keywords <https://docs.ansible.com/ansible/latest/reference_appendices/playbooks_keywords.html>
 
--  `AWK Playbooks for vCenter <https://www.robvit.com/ansible-tower-awx/ansible-vmware-playbook-examples/>`_
+-  AWK Playbooks for vCenter <https://www.robvit.com/ansible-tower-awx/ansible-vmware-playbook-examples/>
 
--  `Implicit localhost <https://docs.ansible.com/ansible/2.6/inventory/implicit_localhost.html>`_
+-  Implicit localhost <https://docs.ansible.com/ansible/2.6/inventory/implicit_localhost.html>
 
 
