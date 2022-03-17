@@ -42,3 +42,6 @@ We install and use `chocolatey` as a windows package manager. Below are listed s
 
 ## Server Error
 `Build 'vsphere-iso.windows' errored after 5 seconds 60 milliseconds: ServerFaultCode: Cannot complete login due to an incorrect user name or password.` - If these error occurs when attempting and builds - verify vCenter credentials
+
+## Using ansible to take actions on individual VMs
+The module is called `community.vmware.wmware_vm_shell` it uses a unique vm_id to reference the vm.  Current VM naming conventions ensure that the vm name is a uid, but moids ect. can be used as well.  Specifying a folder and a vm name fails as a unique id.  The `vm_shell_cwd` option fails to work as advertised on windows 2019.  Had to specify the absolute path of a script to run it.
