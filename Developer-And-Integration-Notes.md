@@ -20,6 +20,10 @@ The easiest way to do that is with a `-var` argument to override the `vcenter_fo
 
 ex. `packer build --only vsphere-iso.machine --var-file machine.pkrvars.hcl -var vcenter_folder="test" .`
 
+### Tips for Using the File Provisioner
+When using the file provisioner to move files, the file source and destination must be explicitly stated on each file being moved. Complications arise when trying to move entire directories; packer puts the files in a random temp folder and the files will not appear in the desired location.
+--Note: This only applies to packer. If moving files or directories after the packer template creation process is complete, disregard these steps and move the directories or files normally.
+
 ## In the case the Destroy Class does not function
 Go to Settings > Delete Project (big red button)
 This doe NOT delete the range and Destroy Range should still function separately.
