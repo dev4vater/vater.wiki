@@ -5,7 +5,10 @@ Semaphore provides a GUI that Instructors and Developers can use to interact wit
 - Group playbooks to projects
 - Manage environments, inventories & repositories
 - Run playbooks from the browser
-- Get notifications about playbook runs [Website](https://ansible-semaphore.com/)
+- Get notifications about playbook runs 
+
+More Information: 
+- [Website](https://ansible-semaphore.com/)
 
 ## Dashboard Display
 Runs on `control` port `4000`.
