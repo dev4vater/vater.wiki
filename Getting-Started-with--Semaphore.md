@@ -13,6 +13,11 @@ Runs on `control` port `4000`.
 Access via web browser of choice: `x.x.x.x:4000`
 
 ## Relevant Task Templates
+
+- A Project is a place to separate management activity. Projects are useful for managing different teams, infrastructures, environments or applications. On the top left hand side, select the ``Management`` project. 
+
+- A Template defines how to run Ansible Playbook. While tasks are running or after a task is completed, you can see the task status and running log.
+
 From the `Management` project, task templates are:
 ```
 Build ISOs
