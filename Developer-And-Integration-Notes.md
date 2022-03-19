@@ -23,7 +23,10 @@ ex. `packer build --only vsphere-iso.machine --var-file machine.pkrvars.hcl -var
 ### Tips for Using the File Provisioner
 When using the file provisioner to move files, the file source and destination must be explicitly stated on each file being moved. Complications arise when trying to move entire directories; packer puts the files in a random temp folder and the files will not appear in the desired location.
 
---Note: This only applies to packer. If moving files or directories after the packer template creation process is complete, disregard these steps and move the files/directories normally.
+- Note: This only applies during the packer golden template building process. If moving files or directories for use or access after the packer template creation process is complete, disregard these steps and feel free to use the `file` provisioner to move entire directories at a time.
+
+### Working with Windows
+Use Windows System Image Manager to create and verify answer files. Windows 10 has the Administrator account disabled by default - if enabled, it can break parts of your build process. Set packer to winrm into the box you're building via the Administrator account if you need complete access (ex. installing vmware-tools)
 
 ## In the case the Destroy Class does not function
 Go to Settings > Delete Project (big red button)
