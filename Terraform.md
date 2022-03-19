@@ -12,7 +12,7 @@ More Information:
 - `Terraform <https://www.terraform.io/intro>`
 
 
-## How is Terraform designed within VATER?
+## How is Terraform integrated within VATER?
 
 ![](https://github.com/uwardlaw/vater/blob/main/diagram/terraformDesign.svg)
 
