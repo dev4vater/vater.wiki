@@ -1,4 +1,4 @@
-## Purpose of Semaphore
+## Getting Started with Semaphore
 Semaphore provides a GUI that Instructors and Developers can use to interact with ansible playbooks. Some benefits of Semaphore include: 
 
 - Build, deploy and rollback task
