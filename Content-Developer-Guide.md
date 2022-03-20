@@ -7,6 +7,7 @@ VATER is designed as a range management solution and should be identified separa
 Unlike VATER which is virtualization technology agnostic - the content __**is**__ virtualization specific:
 Content has been developed and supported for the following technologies
 - VMware vSphere
+
 Support is projected for:
 - Proxmox
 - Vagrant
