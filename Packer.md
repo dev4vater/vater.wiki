@@ -10,9 +10,9 @@ Packer enables developers to create identical machine images for multiple platfo
 
 More Information:
 
- `Installing Packer <https://learn.hashicorp.com/tutorials/packer/get-started-install-cli?in=packer/docker-get-started>`__ 
+ Installing Packer <https://learn.hashicorp.com/tutorials/packer/get-started-install-cli?in=packer/docker-get-started>
 
- `Terminology <https://www.packer.io/docs/terminology>`__ 
+ Terminology <https://www.packer.io/docs/terminology>
 
 ## Packer and Docker
 
@@ -24,7 +24,7 @@ The Docker builder must run on a machine that has Docker Engine installed. The b
 
 More Information:
 
-`Docker Builder <https://www.packer.io/plugins/builders/docker>`_
+Docker Builder <https://www.packer.io/plugins/builders/docker>
 
 ## Packer CLI
 
@@ -35,7 +35,7 @@ Subcommands are executed with packer SUBCOMMAND, where "SUBCOMMAND" is the actua
 
 More Information: 
 
-`Commands <https://www.packer.io/docs/commands>`__ 
+Commands <https://www.packer.io/docs/commands>
 
 ## Packer Templates
 
@@ -45,7 +45,7 @@ Packer is transitioning to a new template configuration format that uses HCL2 --
 
 More Information: 
 
-`HCL Templates <https://www.packer.io/docs/templates/hcl_templates>`__
+HCL Templates <https://www.packer.io/docs/templates/hcl_templates>
 
 ## Packer Chaining
 
@@ -55,35 +55,35 @@ Benefits of chaining include a reduction in time during the image building proce
 
 More Information: 
 
-`Chaining <https://medium.com/swlh/chaining-machine-image-builds-with-packer-b6fd99e35049>`__
+Chaining <https://medium.com/swlh/chaining-machine-image-builds-with-packer-b6fd99e35049>
 
-`Chaining in VATER <https://github.com/uwardlaw/vater/issues/130>`__
+Chaining in VATER <https://github.com/uwardlaw/vater/issues/130>
 
 ## VATER Packer Repo 
 
 Generic Packer Templates with chained builders for Proxmox, Vagrant, VirtualBox, VMWare, and vSphere
 
-`Pack_Everything <https://github.com/rylagek/pack_everything>`__
+Pack_Everything <https://github.com/rylagek/pack_everything>
 
 ## Windows
 
-`Windows Walkthrough <https://www.danielmartins.online/post/hashicorp-packer-build-hcl-windows-10-pro-using-vmware-vsphere-iso-builder>`__
+Windows Walkthrough <https://www.danielmartins.online/post/hashicorp-packer-build-hcl-windows-10-pro-using-vmware-vsphere-iso-builder>
 
 ## *Nix
 
 cloud-init (ubuntu 20.04+)
 
-- `Blog <https://beryju.org/blog/automating-ubuntu-server-20-04-with-packer>`__
+- Blog <https://beryju.org/blog/automating-ubuntu-server-20-04-with-packer>
 
-- `Code <https://github.com/BeryJu/infrastructure/tree/master/packer>`__ 
+- Code <https://github.com/BeryJu/infrastructure/tree/master/packer> 
 
 kickstarter (rocky/centos) 
 
-- `Rocky8 example <https://github.com/eaksel/packer-Rocky8>`__
+- Rocky8 example <https://github.com/eaksel/packer-Rocky8>
 
 ## Limit to Parallel Builds
 
 Parallel builds, while time efficient are resource intensive - current resources prevent >4 parallel builds
 
- More builds attempted will fail due to memory usage
+More builds attempted will fail due to memory usage
 
