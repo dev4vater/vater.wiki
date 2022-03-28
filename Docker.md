@@ -36,4 +36,4 @@ A container is defined by its image as well as any configuration options you pro
 
 More Information: 
 
-- `Docker <https://docs.docker.com/get-started/overview/>`__
+- Docker <https://docs.docker.com/get-started/overview/>
