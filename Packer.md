@@ -1,5 +1,4 @@
-Getting Started with Packer
-==========================
+## Getting Started with Packer
 
 Packer enables developers to create identical machine images for multiple platforms from a single source template. Packer can automate the creation of any type of machine image, including Docker images. 
 
