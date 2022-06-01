@@ -1,5 +1,5 @@
-#Intro 
-## [Home](https://github.com/dev4vater/vater/wiki/Home)
+# Intro 
+- [Home](https://github.com/dev4vater/vater/wiki/Home)
 
 # Developers
 ## [Content Developer Guide](https://github.com/dev4vater/vater/wiki/Content-Developer-Guide)
