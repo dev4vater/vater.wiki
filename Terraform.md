@@ -19,7 +19,7 @@ Configs
 
 - **Ansible**: Ansible is used to kick off terraform builds and provides run time variables to terraform.
 
-- **Terraform**: Terraform states is the mechanism via which it keeps track of resources that are actually deployed in the range. Project workspaces allow you to have multiple states in the same backend, tied to the same configuration. This allows you to deploy multiple distinct instances of the same infrastructure.
+- **Terraform**: Terraform states is the mechanism via which it keeps track of resources that are actually deployed in the range. Project workspaces allow you to have multiple states in the same backend, tied to the same configuration. This allows you to deploy multiple distinct instances of the same infrastructure.  Each student or team will have their own terraform workspace.  
 
 Execution
 ---------
@@ -32,6 +32,29 @@ Execution
 
 
 ## How to Use Terraform
+### Getting Started
+First decide what the networks terraform will build look like.  Then determine what resources such as folders, VM templates ect. already exist and what resources terraform needs to build on the virtualization platform.  Terraform maintains state information about the network and determines what order to build and destroy resources in.  If there is a problem, it likely is with the virtualization platform or the VM templates not terraform.  Attempt a task manually and look into errors for from the virtualization platform before spending time debugging terraform.
+
+Terraform `resource` blocks reference items that terraform will create on the virtualization platform.  `Data` blocks reference items that already exist.  
+
+### File Structure
+terraform
+| main.tf                 # Calls for all terraform modules
+| variables.auto.tfvars   # Contains all variable definitions for non run time variables
+| variables.tf            # Contains all variable declarations and default values for variables provided at run time
+| modules                 #Each enclave in the network diagram is coded into a terraform module.  This allows for segmented builds and testing of the larger network pieces
+-- | dco                  # DCO enclave module
+   --| dco.tf             # Contains references to VM templates, creates networks, clones VMs, takes snapshots
+   --| student.tf         # Contains references to class folders and creates student folders
+   --| variables.tf       # Contains variable declarations for all variables used by the module.  Required duplicate of content in terraform/variables.tf
+   --| vsphere.tf         # Contains required references for vsphere (host, cluster, resource pool, credentials)
+
+-- | fallingStar          # Falling Star enclave module
+   -- |sisi.tf            # Contains references to VM templates, folders, creates networks, clones VMs, takes snapshots 
+   -- | variables.tf      # Contains variable declarations for all variables used by the module.  Required duplicate of content in terraform/variables.tf
+   -- |vsphere.tf         # Contains required references for vsphere (host, cluster, resource pool, credentials)
+
+
 
 ### Debugging
 #### Lock State Errors
