@@ -52,13 +52,39 @@ Terraform is a very powerful tool, but VATER is just using it to clone VMs and b
 
 Avoid hardcoding values in `.tf` files, use variables instead.  Variables must be defined in 2 places, within the module they are used and within the top level `variables.tf` file.  Any values provided at run time must have a default value included so if that run time variable is not required for a module terraform will not throw errors for undefined variables.  All variables that are not provided at run time have values defined in `variables.auto.tfvars`.  If template or network names change this is the file to change the values in.  
 
-Within the module `.tf` files avoid creating variables that only combine other variable values.  For example, VM templates are written like this `"${var.win10Wkst1}_template"` and the outputted VM name is `"${var.win10Wkst1}".  The quotes allow you to combine variables and strings for any specified value.
+Within the module `.tf` files avoid creating variables that only combine other variable values.  For example, VM templates are written like this `"${var.win10Wkst1}_template"` and the outputted VM name is `"${var.win10Wkst1}"`.  The quotes allow you to combine variables and strings for any specified value.
 
 ### Tips & Tricks
+The terraform documentation is accurate and helpful.  It describes how to define all resources and what values terraform accepts.  Existing code in rous includes terraform blocks for single NIC and multiple NIC VMs and pulls most required values from the VM template for consistency.
+
 ## Ansible Semaphore
 ### Convert Methodology
+Ansible playbooks use the following structure: 
+```
+---
+  - hosts: localhost
+    tasks:
+    - name: <task name> 
+      <task function name if necessary>
+        <task body>
+      register: output 
+
+    - name: debug <task name> 
+      ansible.builtin.debug:
+        var: output
+```
+If you're using an ansible playbook to call a different ansible playbook then omit the hosts and tasks lines. 
+
+Most playbooks I found online only contain snippets.  Copying tasks and adding them to this existing structure is the easiest way to incorporate other code into playbooks. 
+
 ### Best Practices
+All ansible variables are kept in `groupvars/all` and ansible references them automatically when you use the syntax `{{ variable_name }}` in your playbook.  
+
 ### Tips & Tricks
+Ansible playbooks are formatted in YAML.  Here is a helpful YAML checker: https://yamlchecker.com/
+
+### Testing
+To run ansible playbooks in semaphore modify `rous/bin/setupNewClass.py` to include the new task.  Within this python script, there is a function to create a task with run time variables and one without run time variables.  Copy an existing `createTaskTemplate` block and change the task name, ansible playbook and dynamicVars if necessary.  Then any new class created in semaphore will contain your task.
 
 # ProxMox
 ## Packer
@@ -95,6 +121,7 @@ Build out the VM once to understand the installation specific questions. Researc
 ### Convert Methodology
 ### Best Practices
 ### Tips & Tricks
+
 # VMware vSphere
 ## Packer
 ### Convert Methodology
