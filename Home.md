@@ -18,6 +18,9 @@ Some benefits of implementing with IAC design principles include:
 
 * **Consistent student experience:** By documenting your configuration  specification, IAC aids configuration management and helps avoid undocumented, ad-hoc configuration changes. As a result, students will have the same environment every time. 
 
+## Theory of VATER
+VATER should be a server that hosts containerized services for the automated management of virtual ranges. In a production environment, taking a content repo as a exact IAC description of the desired training environment. VATER provides the ability to build and destroy individual vms, individual networks (students), and groups of networks (classes) as well as interact granularly with the environment.
+
 ## Key VATER Components
 
 With IAC, the IT infrastructure managed includes physical equipment, such as bare-metal servers, virtual machines, and associated configuration resources. 
@@ -34,10 +37,6 @@ With IAC, the IT infrastructure managed includes physical equipment, such as bar
 
 ## VATER Interface for Instructors
 ![](https://github.com/uwardlaw/vater/blob/main/diagram/instructorExperience.svg)
-
-Theory of VATER:
-VATER should be a server that hosts containerized services for the automated management of virtual ranges. In a production environment, taking a content repo as a exact IAC description of the desired training environment, VATER provides the ability to build and destroy individual vms, individual networks (students), and groups of networks (classes) as well as interact granularly with the environment.
-
 
 
 
