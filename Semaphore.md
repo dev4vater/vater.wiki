@@ -23,8 +23,6 @@ Access via web browser of choice: `x.x.x.x:4000`
 
 From the `Management` project, task templates are:
 ```
-Build ISOs
-Build VMs
 Create Class
 Destroy Class
 ```
@@ -35,7 +33,9 @@ Destroy Range
 Revert VM
 Reset VM
 Rebuild VM
-Other Enclave Specific Actions
+DCO scenario injects
+Create Falling Star
+Destroy Falling Star
 ```
 
 ## Create Class
