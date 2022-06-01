@@ -43,7 +43,17 @@ Build out the VM once to understand the installation specific questions. Researc
 
 ## Terraform
 ### Convert Methodology
+Terraform code for a new network enclave should be converted into a separate terraform module.  To start create a folder in terraform/modules with the new modules name.  Then write the <module name>.tf file inside the module folder.  Include a `varaibles.tf` file with declarations for all variables used within your terraform module.  Include a copy of `vsphere.tf` in the module folder so terraform can connect with the vsphere cluster.
+
+Existing terraform code can be put in the <module name>.tf file but modifying existing terraform modules in `rous` is likely simpler.  Terraform code is broken into blocks.  Each provider such as vsphere or proxmox has blocks specific to that virtualization platform but the content and function is largely the same.  Common blocks reference VM templates, create standard or distributed switches and port groups, clone a VM from a template and take snapshots. 
+ 
 ### Best Practices
+Terraform is a very powerful tool, but VATER is just using it to clone VMs and build virtual networks.  We are not using the post deployment configuration options, all possible VM configuration has been completed in packer and any remaining actions or scenario injects will be performed using ansible.  Templating VM configurations allows for faster and more consistent range deployments. 
+
+Avoid hardcoding values in `.tf` files, use variables instead.  Variables must be defined in 2 places, within the module they are used and within the top level `variables.tf` file.  Any values provided at run time must have a default value included so if that run time variable is not required for a module terraform will not throw errors for undefined variables.  All variables that are not provided at run time have values defined in `variables.auto.tfvars`.  If template or network names change this is the file to change the values in.  
+
+Within the module `.tf` files avoid creating variables that only combine other variable values.  For example, VM templates are written like this `"${var.win10Wkst1}_template"` and the outputted VM name is `"${var.win10Wkst1}".  The quotes allow you to combine variables and strings for any specified value.
+
 ### Tips & Tricks
 ## Ansible Semaphore
 ### Convert Methodology
