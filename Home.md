@@ -30,10 +30,14 @@ With IAC, the IT infrastructure managed includes physical equipment, such as bar
 
 * **Terraform:** is an IAC tool that allows the user to build, change, and version infrastructure safely and efficiently. Terraform uses a high-level configuration language in human-readable, declarative configuration files. 
 
-* **Guacamole:** is a clientless remote desktop gateway that supports standard protocols like VNC, RDP, and SSH. As long as you have access to a web browser, you have access to your machines.
-
 ![](https://github.com/uwardlaw/vater/blob/main/diagram/range.svg)
 
 ## VATER Interface for Instructors
 ![](https://github.com/uwardlaw/vater/blob/main/diagram/instructorExperience.svg)
+
+Theory of VATER:
+VATER should be a server that hosts containerized services for the automated management of virtual ranges. In a production environment, taking a content repo as a exact IAC description of the desired training environment, VATER provides the ability to build and destroy individual vms, individual networks (students), and groups of networks (classes) as well as interact granularly with the environment.
+
+
+
 
