@@ -38,6 +38,7 @@ First decide what the networks terraform will build look like.  Then determine w
 Terraform `resource` blocks reference items that terraform will create on the virtualization platform.  `Data` blocks reference items that already exist.  
 
 ### File Structure
+```
 terraform
 | main.tf                 # Calls for all terraform modules
 | variables.auto.tfvars   # Contains all variable definitions for non run time variables
@@ -53,7 +54,7 @@ terraform
    -- |sisi.tf            # Contains references to VM templates, folders, creates networks, clones VMs, takes snapshots 
    -- | variables.tf      # Contains variable declarations for all variables used by the module.  Required duplicate of content in terraform/variables.tf
    -- |vsphere.tf         # Contains required references for vsphere (host, cluster, resource pool, credentials)
-
+```
 
 
 ### Debugging
