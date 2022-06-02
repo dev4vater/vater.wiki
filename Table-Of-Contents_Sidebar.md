@@ -8,7 +8,7 @@
 ### [Developer Intro](https://github.com/dev4vater/vater/wiki/Developer-Intro)
 ### [Vsphere Developer Guide](https://github.com/dev4vater/vater/wiki/Vsphere-Developers-Guide)
 ### [ProxMox Developer Guide](https://github.com/dev4vater/vater/wiki/ProxMox-Developers-Guide)
-### [VMware Fusion Player](https://github.com/dev4vater/vater/wiki/VMware-Fusion-Player)
+### [VMware Fusion Player Developer Guide](https://github.com/dev4vater/vater/wiki/VMware-Fusion-Player)
 ### [Developer and Integration Notes](https://github.com/dev4vater/vater/wiki/Developer-And-Integration-Notes)
 ### [Resources](https://github.com/dev4vater/vater/wiki/Resources)
 ### [CLI](https://github.com/dev4vater/vater/wiki/VATER-CLI)
