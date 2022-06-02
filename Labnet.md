@@ -9,4 +9,6 @@ Day 0 setup instructions must be complete while Control is connected to the inte
 # Terraform
 The command `terraform init` is required to install new terraform modules, provider compatibility among other things.  This command must be run on control prior to Labnet transfer and must be removed from all ansible scripts once on Labnet because it has internet dependencies. 
 
-Terraform variables are held in `rous/terraform/variables.auto.tfvars`.  The top section which includes vsphere variables must be modified to fit Labnets vsphere cluster.  The `rootFolder` variable must be modified to match the folder on Labnets vsphere where terraform can build
+Terraform variables are held in `rous/terraform/variables.auto.tfvars`.  The top section which includes vsphere variables must be modified to fit Labnets vsphere cluster.  The `rootFolder` variable must be modified to match the folder on Labnets vsphere where terraform can build.
+
+The vsphere networks section must be modified in all `.tf` files.  When testing on ducknet, terraform builds a standard virtual switch, creates a standard port group, waits for the port group to build and then references the new network.  On Labnet there needs to be 1 resource block to reference the distributed switch for the file.  
