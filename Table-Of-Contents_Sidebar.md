@@ -12,6 +12,7 @@
 ### [Developer and Integration Notes](https://github.com/dev4vater/vater/wiki/Developer-And-Integration-Notes)
 ### [Resources](https://github.com/dev4vater/vater/wiki/Resources)
 ### [CLI](https://github.com/dev4vater/vater/wiki/VATER-CLI)
+### [Labnet](https://github.com/dev4vater/vater/wiki/Labnet)
 
 # Tools
 ### [Ansible](https://github.com/dev4vater/vater/wiki/Ansible)
