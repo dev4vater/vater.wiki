@@ -1,6 +1,9 @@
 # Intro 
 ### [Home](https://github.com/dev4vater/vater/wiki/Home)
 
+# Instructors 
+### [Falling Star Guide](https://github.com/dev4vater/vater/wiki/Falling-Star-Guide)
+
 # Developers
 ### [Content Developer Guide](https://github.com/dev4vater/vater/wiki/Content-Developer-Guide)
 ### [Developer and Integration Notes](https://github.com/dev4vater/vater/wiki/Developer-And-Integration-Notes)
