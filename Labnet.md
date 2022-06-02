@@ -1,3 +1,12 @@
+These notes are specific to Labnet transitions but will apply for any network VATER is moved to
+
 # Network
 Labnet is an air gapped network used for training purposes.  Control and all required VM templates are moved onto Labnet prior to production.  Control has several internet dependencies which much be initialized prior to the move or removed once its on Labnet.  
 
+# Setup
+Day 0 setup instructions must be complete while Control is connected to the internet.  Setup installs all the required tools, dependencies and performs a git pull for the vater and rous repos.  The `vater restart` CLI command will build the docker containers for gitea and semaphore for the first time, which also has internet dependencies.  Once these containers are built they do not require internet connections.
+
+# Terraform
+The command `terraform init` is required to install new terraform modules, provider compatibility among other things.  This command must be run on control prior to Labnet transfer and must be removed from all ansible scripts once on Labnet because it has internet dependencies. 
+
+Terraform variables are held in `rous/terraform/variables.auto.tfvars`.  The top section which includes vsphere variables must be modified to fit Labnets vsphere cluster.  The `rootFolder` variable must be modified to match the folder on Labnets vsphere where terraform can build
