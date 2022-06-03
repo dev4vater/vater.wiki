@@ -6,6 +6,7 @@
 
 # Developers
 ### [Developer Intro](https://github.com/dev4vater/vater/wiki/Developer-Intro)
+### [Windows Developer Guide](https://github.com/dev4vater/vater/wiki/Windows-Specific-Development-(to-be-used-prior-to-Packer))
 ### [Vsphere Developer Guide](https://github.com/dev4vater/vater/wiki/Vsphere-Developers-Guide)
 ### [ProxMox Developer Guide](https://github.com/dev4vater/vater/wiki/ProxMox-Developers-Guide)
 ### [VMware Fusion Player Developer Guide](https://github.com/dev4vater/vater/wiki/VMware-Fusion-Player-Developer-Guide)
