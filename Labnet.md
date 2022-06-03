@@ -11,4 +11,15 @@ The command `terraform init` is required to install new terraform modules, provi
 
 Terraform variables are held in `rous/terraform/variables.auto.tfvars`.  The top section which includes vsphere variables must be modified to fit Labnets vsphere cluster.  The `rootFolder` variable must be modified to match the folder on Labnets vsphere where terraform can build.
 
+Vsphere variables for Labnet are:
+```
+vsphere_user = 
+vsphere_password = 
+vsphere_server = "10.10.103.4"
+vsphere_datacenter = "lbnt-edge-dc01"
+vsphere_datastore = "cotr-mdt-ds02"
+vsphere_host = "lbnt-ops-vmh56.labnet.af.mil"
+vsphere_resource_pool = "cotr-dco"
+```
+
 The vsphere networks section must be modified in all `.tf` files.  When testing on ducknet, terraform builds a standard virtual switch, creates a standard port group, waits for the port group to build and then references the new network.  On Labnet there needs to be 1 resource block to reference the distributed switch for the file.  
