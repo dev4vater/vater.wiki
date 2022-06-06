@@ -16,7 +16,11 @@ nameservers:
 ```
 The update control will replace the old version on labnet.  The links on the Labnet splash page point to the VMs DNS name so replacement is required to avoid breaking the infrastructure.  
 
-Also 
+Uodate ssl keys and certs for Control.  Copy these files from the old control into the same location on the updated version.  This is a required security practice for Labnet.  
+```
+key: /etc/cotr-ssl/live/cotr-rng-ctrl01.labnet.af.mil/cotr-rng-ctrl01key.pem
+cert: /etc/cotr-ssl/live/cotr-rng-ctrl01.labnet.af.mil/cotr-rng-ctrl01.pem
+```
 
 # Terraform
 The command `terraform init` is required to install new terraform modules, provider compatibility among other things.  This command must be run on control prior to Labnet transfer and must be removed from all ansible scripts once on Labnet because it has internet dependencies. 
@@ -67,6 +71,7 @@ data "vsphere_network" "test" {
   depends_on = [time_sleep.wait_on_networks]
 }
 ```
+
 # Ansible
 First you must modify vsphere credentials in `tasks/groupvars/all/creds.yml`
 
@@ -77,4 +82,3 @@ Need to update IP address for control in the semaphore GUI.  Update in the follo
 - management/playbook repo
 - <project>/playbook repo
 - <project>/inventory - control
-
