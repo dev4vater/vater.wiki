@@ -6,6 +6,18 @@ Labnet is an air gapped network used for training purposes.  Control and all req
 # Setup
 Day 0 setup instructions must be complete while Control is connected to the internet.  Setup installs all the required tools, dependencies and performs a git pull for the vater and rous repos.  The `vater restart` CLI command will build the docker containers for gitea and semaphore for the first time, which also has internet dependencies.  Once these containers are built they do not require internet connections.
 
+#Control
+The control VM on labnet is named 'cotr-rng-ctrl01`, has a hostname of `cotr-rng-ctrl01.labnet.af.mil, and has a static network configuration of:
+```
+addresses: [10.10.103.252/22]
+gateway4: 10.10.103.254
+nameservers:
+  addresses: [33.30.0.4, 33.3.0.17, 33.30.0.200]
+```
+The update control will replace the old version on labnet.  The links on the Labnet splash page point to the VMs DNS name so replacement is required to avoid breaking the infrastructure.  
+
+Also 
+
 # Terraform
 The command `terraform init` is required to install new terraform modules, provider compatibility among other things.  This command must be run on control prior to Labnet transfer and must be removed from all ansible scripts once on Labnet because it has internet dependencies. 
 
@@ -57,3 +69,12 @@ data "vsphere_network" "test" {
 ```
 # Ansible
 First you must modify vsphere credentials in `tasks/groupvars/all/creds.yml`
+
+# Semaphore 
+Need to update IP address for control in the semaphore GUI.  Update in the following locations
+- management/environment
+- management/inventory - control and localhost
+- management/playbook repo
+- <project>/playbook repo
+- <project>/inventory - control
+
