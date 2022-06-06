@@ -46,6 +46,9 @@ After successfully running `Create Class` template, refresh the browser.  The ne
 ## Troubleshooting Tips
 If a task fails, the first step is to rerun the task.  Occasionally with large builds instructions are not processed by `vsphere` properly and a 2nd attempt will correct this problem.
 
-If not please create a new issue describing the task you were attempting and the error message
+If not please create a new issue describing the task you were attempting and the error message.
+
+## Docker
+VATERs version of semaphore is a custom docker container which allows for run time variable handling.  The first time this container is built when `vater restart` is run in the day 0 directions a copy of the docker container is saved to make subsequent restarts faster.  The initial semaphore user and password are configured at that time.  To remove the docker container delete the folder `~/vater/control-services/images/semaphore` and the tar file `~/vater/control-services/images/semaphore_dynamicVars.tar`
 
 
