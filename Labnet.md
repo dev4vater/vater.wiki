@@ -23,7 +23,7 @@ cert: /etc/cotr-ssl/live/cotr-rng-ctrl01.labnet.af.mil/cotr-rng-ctrl01.pem
 ```
 
 # Terraform
-The command `terraform init` is required to install new terraform modules, provider compatibility among other things.  This command must be run on control prior to Labnet transfer and must be removed from all ansible scripts once on Labnet because it has internet dependencies. 
+The command `terraform init -upgrade` is required to install new terraform modules, provider compatibility among other things.  This command must be run on control prior to Labnet transfer and must be removed from all ansible scripts once on Labnet because it has internet dependencies. 
 
 Terraform variables are held in `rous/terraform/all.auto.tfvars`.  The top section which includes vsphere variables must be modified to fit Labnets vsphere cluster.  Change the values for vsphere credentials in `rous\terraform\variables.auto.tfvars`.  The `rootFolder` variable must be modified to match the folder on Labnets vsphere where terraform can build.  A new variable must be added `vsphere_distributed_switch` to reference the cluster's distributed switch. 
 
