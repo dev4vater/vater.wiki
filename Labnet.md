@@ -6,7 +6,7 @@ Labnet is an air gapped network used for training purposes.  Control and all req
 # Setup
 Day 0 setup instructions must be complete while Control is connected to the internet.  Setup installs all the required tools, dependencies and performs a git pull for the vater and rous repos.  The `vater restart` CLI command will build the docker containers for gitea and semaphore for the first time, which also has internet dependencies.  Once these containers are built they do not require internet connections.
 
-#Control
+# Control
 The control VM on labnet is named 'cotr-rng-ctrl01`, has a hostname of `cotr-rng-ctrl01.labnet.af.mil, and has a static network configuration of:
 ```
 addresses: [10.10.103.252/22]
