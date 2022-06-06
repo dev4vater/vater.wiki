@@ -7,16 +7,16 @@ Labnet is an air gapped network used for training purposes.  Control and all req
 Day 0 setup instructions must be complete while Control is connected to the internet.  Setup installs all the required tools, dependencies and performs a git pull for the vater and rous repos.  The `vater restart` CLI command will build the docker containers for gitea and semaphore for the first time, which also has internet dependencies.  Once these containers are built they do not require internet connections.
 
 # Control
-The control VM on labnet is named 'cotr-rng-ctrl01`, has a hostname of `cotr-rng-ctrl01.labnet.af.mil, and has a static network configuration of:
+The control VM on Labnet is named `cotr-rng-ctrl01`, has a hostname of `cotr-rng-ctrl01.labnet.af.mil`, and has a static network configuration of:
 ```
 addresses: [10.10.103.252/22]
 gateway4: 10.10.103.254
 nameservers:
   addresses: [33.30.0.4, 33.3.0.17, 33.30.0.200]
 ```
-The update control will replace the old version on labnet.  The links on the Labnet splash page point to the VMs DNS name so replacement is required to avoid breaking the infrastructure.  
+The updated control will replace the old version on Labnet.  The links on the Labnet splash page point to the VMs DNS name to allow for easy access to the semaphore GUI.  To access gitea replace the port in the address bar with `3000` after accessing semaphore.  
 
-Uodate ssl keys and certs for Control.  Copy these files from the old control into the same location on the updated version.  This is a required security practice for Labnet.  
+Update ssl keys and certs for Control.  Copy these files from the old control into the same location on the updated version.  This is a required security practice for Labnet.  
 ```
 key: /etc/cotr-ssl/live/cotr-rng-ctrl01.labnet.af.mil/cotr-rng-ctrl01key.pem
 cert: /etc/cotr-ssl/live/cotr-rng-ctrl01.labnet.af.mil/cotr-rng-ctrl01.pem
