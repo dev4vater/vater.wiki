@@ -16,7 +16,7 @@ nameservers:
 ```
 The updated control will replace the old version on Labnet.  The links on the Labnet splash page point to the VMs DNS name to allow for easy access to the semaphore GUI.  To access gitea replace the port in the address bar with `3000` after accessing semaphore.  
 
-Update ssl keys and certs for Control.  Copy these files from the old control into the same location on the updated version.  This is a required security practice for Labnet.  
+Update ssl keys and certs for Control, located in `~/rous/vms/control`. Also in that location, `locations.txt` has the commands to create the folder and place the required files there.
 ```
 key: /etc/cotr-ssl/live/cotr-rng-ctrl01.labnet.af.mil/cotr-rng-ctrl01key.pem
 cert: /etc/cotr-ssl/live/cotr-rng-ctrl01.labnet.af.mil/cotr-rng-ctrl01.pem
