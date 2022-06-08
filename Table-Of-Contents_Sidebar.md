@@ -3,7 +3,6 @@
 
 # Instructors 
 ### [Falling Star Guide](https://github.com/dev4vater/vater/wiki/Falling-Star-Guide)
-### [Demo](https://github.com/dev4vater/vater/wiki/Demo)
 
 # Developers
 ### [Developer Intro](https://github.com/dev4vater/vater/wiki/Developer-Intro)
@@ -15,6 +14,7 @@
 ### [Resources](https://github.com/dev4vater/vater/wiki/Resources)
 ### [CLI](https://github.com/dev4vater/vater/wiki/VATER-CLI)
 ### [Labnet](https://github.com/dev4vater/vater/wiki/Labnet)
+### [Demo](https://github.com/dev4vater/vater/wiki/Demo)
 
 # Tools
 ### [Ansible](https://github.com/dev4vater/vater/wiki/Ansible)
