@@ -1,8 +1,8 @@
 To setup the VATER demo, first follow the Day 0 control setup instructions in the README for this repo.  Then make the following modifications to the demo code for your specific network:
 
 1. In `~/rous` run `git checkout demo` to access the demo branch of the code
-2. Modify the `~/rous/terraform/variables.auto.tfvars` file to include your vsphere credentials and the vsphere cluster information
-3. Modify the `~/rous/tasks/group_vars/all/creds.yml` to include your vsphere credentials and the vsphere cluster information. 
+2. Modify the `~/rous/terraform/variables.auto.tfvars` file to include your vsphere cluster information
+3. Modify the `~/rous/tasks/group_vars/all/creds.yml` to include your vsphere cluster information. 
 4. On the vsphere datastore, have 4 templates ready to use.  They don't need to be in any particular location but the names must be unique.  
 - A router named `vyos_fundamentals_router_template`
 - A windows 10 machine named `win10_domain_template`
