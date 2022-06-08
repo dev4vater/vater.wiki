@@ -4,10 +4,10 @@ To setup the VATER demo, first follow the Day 0 control setup instructions in th
 2. Modify the `~/rous/terraform/variables.auto.tfvars` file to include your vsphere cluster information
 3. Modify the `~/rous/tasks/group_vars/all/creds.yml` to include your vsphere cluster information. 
 4. On the vsphere datastore, have 4 templates ready to use.  They don't need to be in any particular location but the names must be unique.  
-- A router named `vyos_fundamentals_router_template`
-- A windows 10 machine named `win10_domain_template`
-- A windows 10 machine named `win10_student_template`
-- A windows 2019 machine named `win2k19_AD_template`
+- A router named `demo_Rtr_template`
+- A windows 10 machine named `demo_win10_wkst1_template`
+- A windows 10 machine named `demo_win10_wkst2_template`
+- A windows 2019 machine named `demo_win2019_template`
 5. Run `vater sync -b demo` to copy the code into gitea
 6. Open the semaphore GUI at `<control ip>:4000`
 7. Select the `Task Template` button and run `Create Class`.  Provide the class number `U10002` and the number of students when prompted.  Class numbers must begin with a `U` for UCWT or `C` for CWO.
