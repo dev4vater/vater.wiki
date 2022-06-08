@@ -3,6 +3,7 @@
 
 # Instructors 
 ### [Falling Star Guide](https://github.com/dev4vater/vater/wiki/Falling-Star-Guide)
+### [Demo](https://github.com/dev4vater/vater/wiki/Demo)
 
 # Developers
 ### [Developer Intro](https://github.com/dev4vater/vater/wiki/Developer-Intro)
