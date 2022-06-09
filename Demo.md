@@ -13,3 +13,4 @@ To setup the VATER demo, first follow the Day 0 control setup instructions in th
 5. Select the `Task Template` button and run `Create Class`.  Provide the class number `U10002` and the number of students when prompted.  Class numbers must begin with a `U` for UCWT or `C` for CWO.
 6. Refresh the page and select the new class from the drop down menu in the top left
 7. Select the `Task Template` button and run `Create Demo`.  The demo will build in vsphere in the root folder of the datastore for the class and number of students provided. 
+8. Run `Destroy Demo` to remove all VMs and networks from vsphere
