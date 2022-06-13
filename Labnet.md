@@ -82,3 +82,6 @@ Need to update IP address for control in the semaphore GUI.  Update in the follo
 - management/playbook repo
 - <project>/playbook repo
 - <project>/inventory - control
+
+# Creating Website Certs
+Exercises with instructor management GUIs outside of Semaphore will need their own SSL/TLS certs generated and installed on the specified VM.  Certs will be held in `I:/Development/VATER/Certs` and be labeled by project.  Transfer certs to the required VMs and ensure the links in the splash page are working properly. 
