@@ -1,8 +1,8 @@
 General vyos build method:
 1. We build the `vyos.iso` we use from source using https://github.com/vyos/vyos-build
 
-2. Once you have the ISO, we put it in the build folder along with the `main.pkr.hcl`, `variables.pkr.hcl` file and the `variables.pkrvars.hcl` file.
-
+2. Once you have the ISO, we put it in the build folder along with the `main.pkr.hcl`, `variables.pkr.hcl` file and the `variables.autopkrvars.hcl` file.
+(`.autopkrvars.hcl` can also be written as `pkrvars.hcl`)
 3. We can then use our regular packer commands (init, fmt, validate, build) and flags.
 
 <br>
@@ -46,7 +46,8 @@ That concludes the special details in the `source` block.
 
 Provisioning Vyos:
 In the provisioning blocks there are two things we can and should do.
-1. Set interface `IP`s and delete `hw-id`s
+1. Set interface `IP` and delete `hw-id` for each network adapter
+- We need to delete the hw-id to prevent any id conflicts in the scenario where we are using multiple routers from our template in the same network. When we delete it the hw-id will be randomly generated when needed
 2. Set any mirroring or span ports we might need
 
 First we'll look at 1 with our example of needing a template with 3 interfaces:
