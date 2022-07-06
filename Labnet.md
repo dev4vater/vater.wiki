@@ -73,7 +73,7 @@ data "vsphere_network" "test" {
 ```
 
 # Ansible
-First you must modify vsphere credentials in `tasks/groupvars/all/creds.yml`.  Remove all `terraform init` tasks in the ansible playbooks and then test all scripts for any additional internet dependencies.
+First you must modify vsphere credentials in `~/rous/tasks/groupvars/all/creds.yml`.  Remove all `terraform init` tasks in the ansible playbooks and then test all scripts for any additional internet dependencies.
 
 # Semaphore 
 Need to update IP address for control in the semaphore GUI.  Update in the following locations
