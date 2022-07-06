@@ -22,8 +22,6 @@ key: /etc/cotr-ssl/live/cotr-rng-ctrl01.labnet.af.mil/cotr-rng-ctrl01key.pem
 cert: /etc/cotr-ssl/live/cotr-rng-ctrl01.labnet.af.mil/cotr-rng-ctrl01.pem
 ```
 
-Edit the `/etc/hostname` file to change the hostname to `cotr-rng-ctrl01.labnet.af.mil`
-
 # Terraform
 The command `terraform init -upgrade` is required to install new terraform modules, provider compatibility among other things.  This command must be run on control prior to Labnet transfer and must be removed from all ansible scripts once on Labnet because it has internet dependencies. 
 
