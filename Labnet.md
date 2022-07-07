@@ -27,7 +27,7 @@ cert: /etc/cotr-ssl/live/cotr-rng-ctrl01.labnet.af.mil/cotr-rng-ctrl01.pem
 # Terraform
 The command `terraform init -upgrade` is required to install new terraform modules, provider compatibility among other things.  This command must be run on control prior to Labnet transfer and must be removed from all ansible scripts once on Labnet because it has internet dependencies. 
 
-Terraform variables are held in `rous/terraform/all.auto.tfvars`.  The top section which includes vsphere variables must be modified to fit Labnets vsphere cluster.  Change the values for vsphere credentials in `rous\terraform\variables.auto.tfvars`.  The `rootFolder` variable must be modified to match the folder on Labnets vsphere where terraform can build.  A new variable must be added `vsphere_distributed_switch` to reference the cluster's distributed switch. 
+Terraform variables are held in `rous/terraform/all.auto.tfvars`.  The top section which includes vsphere variables must be modified to fit Labnets vsphere cluster.  Change the values for vsphere credentials in `rous\terraform\variables.auto.tfvars`.  A new variable must be added `vsphere_distributed_switch` to reference the cluster's distributed switch. This variable needs to be defined in `all.auto.tfvars`, declared in `variables.tf`, passed to the module in `main.tf` and defined in the modules `variables.tf` file.
 
 Vsphere variables for Labnet are:
 ```
@@ -40,7 +40,7 @@ vsphere_distributed_switch = "cotr-edge-vdsw01"
 rootFolder = "17S"
 ```
 
-The vsphere networks section must be modified in all `.tf` files.  When testing on ducknet, terraform builds a standard virtual switch, creates a standard port group, waits for the port group to build and then references the new network.  On Labnet there needs to be 1 data block to reference the distributed switch for the file.  
+The vsphere networks section must be modified in all `.tf` files containing network resource blocks (ex. sisi.tf, dco.tf).  When testing on ducknet, terraform builds a standard virtual switch, creates a standard port group, waits for the port group to build and then references the new network.  On Labnet there needs to be 1 data block to reference the distributed switch for the file.  
 
 ```
 data "vsphere_distributed_virtual_switch" "vds" {
