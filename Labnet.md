@@ -38,6 +38,7 @@ vsphere_host = "lbnt-ops-vmh56.labnet.af.mil"
 vsphere_resource_pool = "cotr-dco"
 vsphere_distributed_switch = "cotr-edge-vdsw01"
 rootFolder = "17S"
+managementNet = "KSLRCOTRMGMT"
 ```
 
 The vsphere networks section must be modified in all `.tf` files containing network resource blocks (ex. sisi.tf, dco.tf).  When testing on ducknet, terraform builds a standard virtual switch, creates a standard port group, waits for the port group to build and then references the new network.  On Labnet there needs to be 1 data block to reference the distributed switch for the file.  
