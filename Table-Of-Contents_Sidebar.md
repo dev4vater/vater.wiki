@@ -28,4 +28,4 @@
 
 # Trouble shooting
 ### [Vater](https://github.com/dev4vater/vater/wiki/VATER-trouble-shoot)
-### [Semaphore](https://github.com/dev4vater/wiki/Semaphore-trouble-shoot)
+### [Semaphore](https://github.com/dev4vater/wiki/Semaphore-Trouble-Shoot)
