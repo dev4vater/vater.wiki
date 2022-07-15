@@ -3,6 +3,11 @@ This issue is related to the access_key (semaphore) not being the same between w
 * Navigate to your hosted Ansible Semaphore (<host-ip>:4000) **Key Store**
 * Delete the control ssh key
 * Click "new key" and call it "control", the type is SSH-key
-* Copy the semaphore ssh key from your control-vm where it says private key\*
+* Copy the semaphore ssh key from your control-vm where it says private key\*, if you don't have a semaphore key, create one with ssh-keygen
+
+
+
+
+
 
 **\*Note** only copy between the header -----BEGIN OPENSSH PRIVATE KEY------ and footer ----END OPENSSH PRIVATE KEY------
