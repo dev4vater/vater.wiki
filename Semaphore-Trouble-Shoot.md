@@ -4,7 +4,7 @@ This issue is related to the access_key (semaphore) not being the same between w
 * Delete the control ssh key
 * Click "new key" and call it "control", the type is SSH-key
 * Copy the semaphore ssh key from your control-vm where it says private key\*, if you don't have a semaphore key, create one with ssh-keygen
-* Ensure the inventory you are using for the task is also called "control"
+* In inventory, click localhost and ensure it's using the 'user credentials' of 'control'
 
 
 
