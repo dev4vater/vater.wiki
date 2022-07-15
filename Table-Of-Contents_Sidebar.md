@@ -25,3 +25,7 @@
 ### [Packer](https://github.com/dev4vater/vater/wiki/Packer)
 ### [Semaphore](https://github.com/dev4vater/vater/wiki/Semaphore)
 ### [Terraform](https://github.com/dev4vater/vater/wiki/Semaphore)
+
+# Trouble shooting
+### [Vater](https://github.com/dev4vater/vater/wiki/VATER-CLI/trouble-shooting
+### [Semaphore](https://github.com/dev4vater/wiki/Semaphore/trouble-shooting
