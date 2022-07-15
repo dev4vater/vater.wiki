@@ -27,5 +27,5 @@
 ### [Terraform](https://github.com/dev4vater/vater/wiki/Semaphore)
 
 # Trouble shooting
-### [Vater](https://github.com/dev4vater/vater/wiki/VATER-CLI/trouble-shooting
-### [Semaphore](https://github.com/dev4vater/wiki/Semaphore/trouble-shooting
+### [Vater](https://github.com/dev4vater/vater/wiki/VATER-trouble-shoot)
+### [Semaphore](https://github.com/dev4vater/wiki/Semaphore-trouble-shoot)
