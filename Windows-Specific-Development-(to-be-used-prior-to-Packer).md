@@ -52,3 +52,5 @@ SMB Network share: https://www.msnoob.com/powershell-command-to-create-a-network
 the difference: https://blog.wisefaq.com/2020/04/23/new-smbmapping-vs-new-psdrive/
 
 linux zipping for windows compatibility: https://superuser.com/questions/5155/how-to-create-a-zip-file-compatible-with-windows-under-linux
+
+https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/deployment-troubleshooting-and-log-files?view=windows-10
