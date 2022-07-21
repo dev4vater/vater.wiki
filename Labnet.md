@@ -27,7 +27,7 @@ cert: /etc/cotr-ssl/live/cotr-rng-ctrl01.labnet.af.mil/cotr-rng-ctrl01.pem
 # Terraform
 The command `terraform init -upgrade` is required to install new terraform modules, provider compatibility among other things.  This command must be run on control prior to Labnet transfer and must be removed from all ansible scripts once on Labnet because it has internet dependencies. 
 
-Terraform variables are held in `rous/terraform/all.auto.tfvars`.  The top section which includes vsphere variables must be modified to fit Labnets vsphere cluster.  Change the values for vsphere credentials in `rous\terraform\variables.auto.tfvars`.  A new variable must be added `vsphere_distributed_switch` to reference the cluster's distributed switch. This variable needs to be defined in `all.auto.tfvars`, declared in `variables.tf`, passed to the module in `main.tf` and defined in the modules `variables.tf` file.
+Terraform variables are held in `rous/terraform/all.auto.tfvars`.  The top section which includes vsphere variables must be modified to fit Labnets vsphere cluster.  Change the values for vsphere credentials in `rous\terraform\variables.auto.tfvars`.  A new variable must be added `vsphere_distributed_switch` to reference the cluster's distributed switch. This variable needs to be defined in `all.auto.tfvars`, declared in `variables.tf`, passed to the module in `main.tf` and defined in the modules `variables.tf` file.  Repeat the same actions for `vlan` to allocate a vlan for each student.  When defining the vlan variable in `all.auto.tfvars` the default value is `2000`.  Don't include an entry for `vlan` in `variables.tf`.
 
 Vsphere variables for Labnet are:
 ```
@@ -61,6 +61,7 @@ resource "vsphere_distributed_port_group" "test"{
                     "${data.vsphere_distributed_virtual_switch.vds.uplinks[1]}"
                   ]
   number_of_ports = 8
+  vlan_id = "${var.vlan}"
 }
 
 #wait time to ensure port group is built before reference
@@ -76,7 +77,14 @@ data "vsphere_network" "test" {
 ```
 
 # Ansible
-First you must modify vsphere credentials in `~/rous/tasks/groupvars/all/creds.yml`.  Remove all `terraform init` tasks in the ansible playbooks and then test all scripts for any additional internet dependencies.
+First you must modify vsphere credentials in `~/rous/tasks/groupvars/all/creds.yml`.  Also add a file `~/rous/tasks/groupvars/all/vlans.yml` and include the following entries
+```
+fallingStar:
+  team01: 2001
+  team02: 2002
+
+```
+Remove all `terraform init` tasks in the ansible playbooks and then test all scripts for any additional internet dependencies.  In the playbook `createFallingStar.applyEnclave.yml` add to the `apply for {{ item }}` task another variable `-var=vlan={{ fallingStar[item] }}`.  This will pass the vlan values to terraform.
 
 # Semaphore 
 Need to update IP address for control in the semaphore GUI.  Update in the following locations
