@@ -30,7 +30,7 @@ When using the file provisioner to move files, the file source and destination m
 ### Working with Windows
 Use Windows System Image Manager to create and verify answer files. Windows 10 has the Administrator account disabled by default - if enabled, it can break parts of your build process. Set packer to winrm into the box you're building via the Administrator account if you need complete access (ex. installing vmware-tools)
 
-# Winrm Connection Troubleshooting
+#### Winrm Connection Troubleshooting
 `Error processing command: Error uploading ps script containing env vars: Error uploading file to $env:TEMP\winrmcp-75ee3ed4-5f54-414b-758d-0c6384b86580.tmp: Couldn't create shell: http response error: 401 - invalid content type`
 
 Above error is attributed to winrm disconnection/interruption, and seems to occur in domain environments as a result of changes to the machine configuration, such as those resulting from sysprep or rename-computer. Moving the command that performs these configuration changes to the very end of the build, after a delayed shutdown command, bypasses the error.
