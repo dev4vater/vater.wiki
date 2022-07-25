@@ -54,3 +54,7 @@ the difference: https://blog.wisefaq.com/2020/04/23/new-smbmapping-vs-new-psdriv
 linux zipping for windows compatibility: https://superuser.com/questions/5155/how-to-create-a-zip-file-compatible-with-windows-under-linux
 
 https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/deployment-troubleshooting-and-log-files?view=windows-10
+
+`Error processing command: Error uploading ps script containing env vars: Error uploading file to $env:TEMP\winrmcp-75ee3ed4-5f54-414b-758d-0c6384b86580.tmp: Couldn't create shell: http response error: 401 - invalid content type`
+
+Above error is attributed to winrm disconnection/interruption, and seems to occur in domain environments as a result of changes to the machine configuration, such as those resulting from `sysprep` or `rename-computer`. Moving the command that performs these configuration changes to the very end of the build, after a delayed shutdown command, bypasses the error. 
