@@ -1,6 +1,10 @@
 Making the most of your answer file
 
-<ComputerName>*</ComputerName>
+Answer files should be verified with [Windows System Image Manager](https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/wsim/windows-system-image-manager-overview-topics)
+
+Tips listed below:
+
+```<ComputerName>*</ComputerName>```
 Or
 Set new computer name `Rename-computer -newname {server name}`
 *Must* Restart after `Restart-Computer`
