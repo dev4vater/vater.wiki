@@ -16,13 +16,15 @@ gateway4: 10.10.103.254
 nameservers:
   addresses: [33.30.0.4, 33.3.0.17, 33.30.0.200]
 ```
-The updated control will replace the old version on Labnet.  The links on the Labnet splash page point to the VMs DNS name to allow for easy access to the semaphore GUI.  To access gitea replace the port in the address bar with `3000` after accessing semaphore.  
-
 Update ssl keys and certs for Control, located in `~/rous/vms/control`. Also in that location, `locations.txt` has the commands to create the folder and place the required files there.
 ```
 key: /etc/cotr-ssl/live/cotr-rng-ctrl01.labnet.af.mil/cotr-rng-ctrl01key.pem
 cert: /etc/cotr-ssl/live/cotr-rng-ctrl01.labnet.af.mil/cotr-rng-ctrl01.pem
 ```
+
+`locations.txt` also specifies the directory to move the nginx configuration file to so that the links on labnet's splash page point to control's semaphore gui.
+
+The updated control will replace the old version on Labnet.  The links on the Labnet splash page point to the VMs DNS name to allow for easy access to the semaphore GUI.  To access gitea replace the port in the address bar with `3000` after accessing semaphore.  
 
 # Terraform
 The command `terraform init -upgrade` is required to install new terraform modules, provider compatibility among other things.  This command must be run on control prior to Labnet transfer and must be removed from all ansible scripts once on Labnet because it has internet dependencies. 
