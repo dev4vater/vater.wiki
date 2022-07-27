@@ -22,8 +22,14 @@ key: /etc/cotr-ssl/live/cotr-rng-ctrl01.labnet.af.mil/cotr-rng-ctrl01key.pem
 cert: /etc/cotr-ssl/live/cotr-rng-ctrl01.labnet.af.mil/cotr-rng-ctrl01.pem
 ```
 
-`locations.txt` also specifies the directory to move the nginx configuration file to so that the links on labnet's splash page point to control's semaphore gui.
+`locations.txt` also specifies the directory to move the nginx configuration file to so that the links on labnet's splash page point to control's semaphore gui. Run these commands to initialize the nginx server and allow the seamaphore gui to be accessible.
 
+```
+systemctl stop nginx
+systemctl start nginx
+vater restart -s semaphore
+```
+ 
 The updated control will replace the old version on Labnet.  The links on the Labnet splash page point to the VMs DNS name to allow for easy access to the semaphore GUI.  To access gitea replace the port in the address bar with `3000` after accessing semaphore.  
 
 # Terraform
