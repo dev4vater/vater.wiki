@@ -35,6 +35,9 @@ Use Windows System Image Manager to create and verify answer files. Windows 10 h
 
 Above error is attributed to winrm disconnection/interruption, and seems to occur in domain environments as a result of changes to the machine configuration, such as those resulting from sysprep or rename-computer. Moving the command that performs these configuration changes to the very end of the build, after a delayed shutdown command, bypasses the error.
 
+### Ubuntu build hangs while waiting on SSH
+This is a known issue with the High Tide IADS build. You'll have to manually open the VM packer is building in VSphere and wait for the autoinstall to finish. Once you can interact with the CLI, add the IP packer is trying to connect to. Ubuntu pulls a new IP when it restarts during the initial setup process, which makes it undiscoverable by Packer. 
+
 ## In the case the Destroy Class does not function
 Go to Settings > Delete Project (big red button)
 This doe NOT delete the range and Destroy Range should still function separately.
