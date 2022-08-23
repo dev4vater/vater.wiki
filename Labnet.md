@@ -32,6 +32,11 @@ vater restart -s semaphore
  
 The updated control will replace the old version on Labnet.  The links on the Labnet splash page point to the VMs DNS name to allow for easy access to the semaphore GUI.  To access gitea replace the port in the address bar with `3000` after accessing semaphore.  
 
+# IADS Control
+The management IP will need to be changed to the Labnet subnet. To do so, update the IP on interface ens192 to the desired IP. Next, run the ``update-conf.sh`` script located in ``/home/control/``. This script will update all existing configuration files with the currently set management IP and restart the affected services.
+
+The exercise IP on interface ens224 shouldn't need to be changed, but if it does the update will have to be performed manually. Instructions on how to do this are provided in the ``update-conf.sh`` script.
+
 # Terraform
 The command `terraform init -upgrade` is required to install new terraform modules, provider compatibility among other things.  This command must be run on control prior to Labnet transfer and must be removed from all ansible scripts once on Labnet because it has internet dependencies. 
 
