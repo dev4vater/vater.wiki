@@ -36,7 +36,7 @@ Use Windows System Image Manager to create and verify answer files. Windows 10 h
 Above error is attributed to winrm disconnection/interruption, and seems to occur in domain environments as a result of changes to the machine configuration, such as those resulting from sysprep or rename-computer. Moving the command that performs these configuration changes to the very end of the build, after a delayed shutdown command, bypasses the error.
 
 ### Ubuntu build hangs while waiting on SSH
-This is a known issue with the High Tide IADS build. You'll have to manually open the VM packer is building in VSphere and wait for the autoinstall to finish. Once you can interact with the CLI, add the IP packer is trying to connect to. Ubuntu pulls a new IP when it restarts during the initial setup process, which makes it undiscoverable by Packer. 
+While configured for DHCP, Ubuntu builds will pull a new IP on first restart. If Packer registers the initial IP, it will not be able to establish an SSH connection after the boot command completes. To fix this, append ``<wait300>`` to the end of the boot command so the box has time to reboot and pull a new IP before Packer attempts a connection.
 
 ## In the case the Destroy Class does not function
 Go to Settings > Delete Project (big red button)
