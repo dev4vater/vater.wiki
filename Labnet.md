@@ -34,7 +34,7 @@ The updated control will replace the old version on Labnet.  The links on the La
 
 # IADS Control
 ## High Tide 
-The management IP will need to be changed to the Labnet subnet. To do so, update the IP on interface ens192 to the desired IP. Next, run the ``update-conf.sh`` script located in ``/home/control/``. This script will update all existing configuration files with the currently set management IP and restart the affected services.
+The management IP will need to be changed to the Labnet subnet. To do so, update the IP on interface ens192 to the desired IP in the ``/etc/netplan/00-installer-config.yaml``. Run ``sudo netplan apply``, followed by the ``update-conf.sh`` script located in ``/home/control/``. This script will update all existing configuration files with the currently set management IP and restart the effected services.
 
 The exercise IP on interface ens224 shouldn't need to be changed, but if it does the update will have to be performed manually. Instructions on how to do this are provided in the ``update-conf.sh`` script.
 
