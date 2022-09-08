@@ -65,25 +65,19 @@ data "vsphere_distributed_virtual_switch" "vds" {
 
 ```
 
-After this block have terraform reference all pre-built required networks.  Mr. Vinson is creating networks manually and assigning VLANs on a physical switch for us.
+Remove the `vsphere_host_port_group` and `time_sleep` blocks. Then remove the `depends_on` line from the `vsphere_network` block.  Mr. Vinson is creating networks manually and assigning VLANs on a physical switch for us.
 
 ```
 data "vsphere_network" "test" {
   name = "${var.class}_${var.team}_test"
   datacenter_id = data.vsphere_datacenter.dc.id
-  depends_on = [time_sleep.wait_on_networks]
 }
 ```
 
 # Ansible
-First you must modify vsphere credentials in `~/rous/tasks/groupvars/all/creds.yml`.  Also add a file `~/rous/tasks/groupvars/all/vlans.yml` and include the following entries
-```
-fallingStar:
-  team01: 2001
-  team02: 2002
+First you must modify vsphere credentials in `~/rous/tasks/groupvars/all/creds.yml`.  
 
-```
-Remove all `terraform init` tasks in the ansible playbooks and then test all scripts for any additional internet dependencies.  In the playbook `createFallingStar.applyEnclave.yml` add to the `apply for {{ item }}` task another variable `-var=vlan={{ fallingStar[item] }}`.  This will pass the vlan values to terraform.
+Remove all `terraform init` tasks in the ansible playbooks and then test all scripts for any additional internet dependencies. 
 
 # Semaphore 
 Need to update IP address for control in the semaphore GUI.  Update in the following locations
