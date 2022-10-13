@@ -24,12 +24,6 @@ cert: /etc/cotr-ssl/live/cotr-rng-ctrl01.labnet.af.mil/cotr-rng-ctrl01.pem
 
 `locations.sh` also initializes the nginx server.  After the script finishes executing run `vater restart -s semaphore` to reboot the service.  Semaphore now will be accessible from the VATER link on the labnet home page. 
 
-```
-systemctl stop nginx
-systemctl start nginx
-vater restart -s semaphore
-```
- 
 The updated control will replace the old version on Labnet.  The links on the Labnet splash page point to the VMs DNS name to allow for easy access to the semaphore GUI.  To access gitea replace the port in the address bar with `3000` after accessing semaphore.  
 
 # IADS Control
