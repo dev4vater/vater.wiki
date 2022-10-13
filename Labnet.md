@@ -16,13 +16,13 @@ gateway4: 10.10.103.254
 nameservers:
   addresses: [33.30.0.4, 33.3.0.17, 33.30.0.200]
 ```
-Update ssl keys and certs for Control, located in `~/rous/vms/control`. Also in that location, `locations.txt` has the commands to create the folder and place the required files there.
+Update ssl keys and certs for Control by running script located in `~/rous/vms/control/locations.sh`. This script places a cert and key file in these locations.
 ```
 key: /etc/cotr-ssl/live/cotr-rng-ctrl01.labnet.af.mil/cotr-rng-ctrl01key.pem
 cert: /etc/cotr-ssl/live/cotr-rng-ctrl01.labnet.af.mil/cotr-rng-ctrl01.pem
 ```
 
-`locations.txt` also specifies the directory to move the nginx configuration file to so that the links on labnet's splash page point to control's semaphore gui. Run these commands to initialize the nginx server and allow the seamaphore gui to be accessible.
+`locations.sh` also initializes the nginx server.  After the script finishes executing run `vater restart -s semaphore` to reboot the service.  Semaphore now will be accessible from the VATER link on the labnet home page. 
 
 ```
 systemctl stop nginx
