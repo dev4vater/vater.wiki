@@ -1,5 +1,5 @@
 ## Semaphore
-For more detailed information please check the [semaphore page](https:/github.com/dev4vater/vater/wiki/Semaphore) we have outlined in the wiki.
+For more detailed information please check the [semaphore page](https://github.com/dev4vater/vater/wiki/Semaphore) we have outlined in the wiki.
 
 This page just outlines what the GUI should look like the first time after installation and the process of adding a "class"
 
