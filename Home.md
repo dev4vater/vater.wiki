@@ -6,7 +6,21 @@ VATER == Virtualization-Agnostic Training and Evaluation Range
 
 The goal of VATER is to develop an interactive range that can be utilized by students, with a focus on making the range solution resilient and sustainable in the face of anticipated changes. This range will be created using Infrastructure As Code (IAC) principles. 
 
-## Infrastructure As Code
+## Getting Started
+### Installing and Configuring VATER
+Please check the sidebar for "Installation"
+
+### How to use VATER
+Once VATER is installed and configured there is a command line interface (CLI) set in the environment PATH of bash.
+
+This `vater` CLI tool is mainly for restarting the micro-services, clean-up/teardown, and killing hanging terraform tasks.
+
+`vater -h` will give the help dialogue to assist with syntax and functionality.
+
+***
+## About
+
+### Infrastructure As Code
 
 Infrastructure As Code is the managing and provisioning of infrastructure through code, either with scripts or declarative definitions, instead of through manual processes. 
 
@@ -18,10 +32,10 @@ Some benefits of implementing with IAC design principles include:
 
 * **Consistent student experience:** By documenting your configuration  specification, IAC aids configuration management and helps avoid undocumented, ad-hoc configuration changes. As a result, students will have the same environment every time. 
 
-## Theory of VATER
+### Theory of VATER
 VATER should be a server that hosts containerized services for the automated management of virtual ranges. In a production environment, taking a content repo as a exact IAC description of the desired training environment. VATER provides the ability to build and destroy individual vms, individual networks (students), and groups of networks (classes) as well as interact granularly with the environment.
 
-## Key VATER Components
+### Key VATER Components
 
 With IAC, the IT infrastructure managed includes physical equipment, such as bare-metal servers, virtual machines, and associated configuration resources. 
 
@@ -35,7 +49,7 @@ With IAC, the IT infrastructure managed includes physical equipment, such as bar
 
 ![](https://github.com/uwardlaw/vater/blob/main/diagram/range.svg)
 
-## VATER Interface for Instructors
+### VATER Interface for Instructors
 ![](https://github.com/uwardlaw/vater/blob/main/diagram/instructorExperience.svg)
 
 
