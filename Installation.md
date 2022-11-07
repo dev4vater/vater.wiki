@@ -37,6 +37,7 @@ Please setup a static ip address for the control VM:
 > The first time VATER restarts, it will check if the semaphore image is built. If it is not built it will take ~ 20min
 
 > Please wait ~ 1min before entering passwords for gitea or semaphore. If a timeout occurs, give more time for the service to restart before entering the password
+
 ![image](https://user-images.githubusercontent.com/36013253/200370553-a69fddae-e965-4409-9ed8-9997d37b17e0.png)
 
 ***
