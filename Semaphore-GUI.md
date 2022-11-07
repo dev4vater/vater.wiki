@@ -25,4 +25,6 @@ If the task is successful but you do not see the class in the GUI, please refres
 
 ***
 At this point you should be able to click into the class and view their respective `task templates`. It should have several templates to build various exercises, restart a VM, etc.
+![image](https://user-images.githubusercontent.com/36013253/200378187-fd4c7b4d-275f-4ec8-abe0-a439ab751d73.png)
+
 
