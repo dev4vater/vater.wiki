@@ -13,8 +13,6 @@ Please check the sidebar for "Installation"
 ### How to use VATER
 Once VATER is installed and configured there is a command line interface (CLI) set in the environment PATH of bash.
 
-This `vater` CLI tool is mainly for restarting the micro-services, clean-up/teardown, and killing hanging terraform tasks.
-
 `vater -h` will give the help dialogue to assist with syntax and functionality.
 
 For more information, check the [cli](https://github.com/dev4vater/vater/wiki/VATER-CLI) page
