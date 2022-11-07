@@ -17,6 +17,10 @@ This `vater` CLI tool is mainly for restarting the micro-services, clean-up/tear
 
 `vater -h` will give the help dialogue to assist with syntax and functionality.
 
+For more information, check the [cli](https://github.com/dev4vater/vater/wiki/cli) page
+
+VATER hosts semaphore on a webpage, default port 4000. For information on building a lab range check under Getting Started.
+
 ***
 ## About
 
