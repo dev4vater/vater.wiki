@@ -3,6 +3,7 @@
 
 # Getting Started
 ### [Installation](https://github.com/dev4vater/vater/wiki/Installation)
+### [Semaphore GUI](https://github.com/dev4vater/vater/wiki/Semaphore-GUI)
 
 # Instructors 
 ### [Falling Star Guide](https://github.com/dev4vater/vater/wiki/Falling-Star-Guide)
