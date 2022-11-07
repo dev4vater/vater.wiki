@@ -1,6 +1,9 @@
 # Intro 
 ### [Home](https://github.com/dev4vater/vater/wiki/Home)
 
+# Getting Started
+### [Installation](https://github.com/dev4vater/vater/wiki/Installation)
+
 # Instructors 
 ### [Falling Star Guide](https://github.com/dev4vater/vater/wiki/Falling-Star-Guide)
 
