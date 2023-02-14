@@ -14,6 +14,22 @@ If this is not successful use the CLI to clean and restart the service:
 ## Removing repositories from Semaphore
 When semaphore runs it will create a copy of the `gitea` repository named `repository_project#_#`.  This repository should be updated anytime the code changes in `gitea`.  If it fails to update, you can access the docker host with the VATER CLI.  Then navigate to `/tmp/semaphore` and run the command `rm -rf repository_project#_#` Rerunning the task template will cause semaphore to make a new copy of the code in gitea
 
+## Adding tasks to Semaphore
+New tasks should be created in the /home/control/rous/tasks/ directory. Any time you create or modify a task, push the changes to the local Gitea repository with the following commands:
+`git add <file>`
+`git commit -m "<comment>"`
+`vater sync -b labnet`
+
+## Add task to web GUI
+Access `/control/home/rous/bin/setupNewClass.py`. Add your task definition to the python file. Most of the variables can be copied directly from existing tasks. Replace  `templateName=<templateName>` with the name of your task, and `playbookPath=ansiblePathInRepository + <file>` with the yaml file associated with the task you want to run.
+
+Save the file and run the following commands:
+`git add /home/control/rous/bin/setupNewClass.py`
+`git commit -m "<comment>"`
+`vater sync -b labnet`
+
+Please note that to reflect the changes in the web GUI, you will need to run the `Create Class` task again from the Management environment in Semaphore.
+
 ## Troubleshooting Packer Builds
 When building packer templates - the `--force` option deletes previous build artifacts. To circumvent loss of development progress, a good development practice is to alternate between a `production folder` and a `testing folder`. Once "testing" completes sucessfully, you can `packer build --force` with confidence in the `production folder`.
 The easiest way to do that is with a `-var` argument to override the `vcenter_folder` variable:
