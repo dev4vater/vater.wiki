@@ -1,4 +1,4 @@
-# `vater restart` not working
+## `vater restart` not working
 ### No connection/timeout to Gitea 
 Wait a few minutes (up to 10 minutes for gitea initialization) before entering the password for gitea
 ### Permission denied/container issues
