@@ -11,3 +11,6 @@ This issue is related to the access_key (semaphore) not being the same between w
 
 
 **\*Note** only copy between the header -----BEGIN OPENSSH PRIVATE KEY------ and footer ----END OPENSSH PRIVATE KEY------
+
+## Semaphore web GUI not available
+Run `vater restart -s semaphore`
