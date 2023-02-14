@@ -35,6 +35,8 @@ The exercise IP on interface ens224 shouldn't need to be changed, but if it does
 # Terraform
 The command `terraform init -upgrade` is required to install new terraform modules, provider compatibility among other things.  This command must be run on control prior to Labnet transfer and must be removed from all ansible scripts once on Labnet because it has internet dependencies. 
 
+If you add a new module on Labnet, run `terraform init -plugin-dir=".terraform/providers/"` from /control/home/terraform/. This will bypass the internet dependencies. 
+
 Terraform variables are held in `rous/terraform/all.auto.tfvars`.  The top section which includes vsphere variables must be modified to fit Labnets vsphere cluster.  Change the values for vsphere credentials in `rous\terraform\variables.auto.tfvars`.  A new variable must be added `vsphere_distributed_switch` to reference the cluster's distributed switch. This variable needs to be defined in `all.auto.tfvars`, declared in `variables.tf`, passed to the module in `main.tf` and defined in the modules `variables.tf` file.  Repeat the same actions for `vlan` to allocate a vlan for each student.  When defining the vlan variable in `all.auto.tfvars` the default value is `2000`.  Don't include an entry for `vlan` in `variables.tf`.
 
 Vsphere variables for Labnet are:
