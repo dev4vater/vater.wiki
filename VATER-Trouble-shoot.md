@@ -16,6 +16,6 @@ This issue is a result of the Semaphore docker container, which copies and store
 * `sudo docker ps`
 * Identify the Semaphore docker container name
 * `sudo docker exec -it <container_name> /bin/sh`
-* `rm -rg /tmp/semaphore/*`
+* `rm -rf /tmp/semaphore/*`
 * `exit`
 
