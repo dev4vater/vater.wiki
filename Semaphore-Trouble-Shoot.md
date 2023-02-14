@@ -14,3 +14,4 @@ This issue is related to the access_key (semaphore) not being the same between w
 
 ## Semaphore web GUI not available
 Run `vater restart -s semaphore`
+Refresh the webpage. 
