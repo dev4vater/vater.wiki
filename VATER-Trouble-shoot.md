@@ -10,7 +10,7 @@ If you are seeing a permission denied/issues with containers then perform the fo
 * `vater clean`
 Then attempt another `vater restart`
 
-### VATER control runs out of disk space
+## VATER control runs out of disk space
 This issue is a result of the Semaphore docker container, which copies and stores the Gitea repository on every task execution. To clear out the directory containing this data, run the following commands on the VATER controller:
 
 * `sudo docker ps`
