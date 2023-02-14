@@ -69,6 +69,8 @@ data "vsphere_network" "test" {
   datacenter_id = data.vsphere_datacenter.dc.id
 }
 ```
+# Gitea
+**WARNING: Do NOT restart the Gitea service on Labnet.** The Gitea container will not be able to build without internet dependencies, and Ansible/Semaphore will not run without Gitea. The only way to recover from a Gitea issue is to revert the control to the last known good state.
 
 # Ansible
 First you must modify vsphere credentials in `~/rous/tasks/groupvars/all/creds.yml`.  
